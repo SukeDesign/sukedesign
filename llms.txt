@@ -20,5 +20,5 @@ Facts:
 
 ## Contact & legal
 - [Contact](https://sukedesign.de/#contact): Location, email and telephone.
-- [Legal Notice (Impressum)](https://sukedesign.de/legals.html#impressum): Operator, address, legal form, liability, copyright.
-- [Privacy Policy](https://sukedesign.de/legals.html#privacy): Privacy policy (currently a draft).
+- [Imprint (Impressum)](https://sukedesign.de/legals.html#impressum): Operator, address, legal form, liability, copyright.
+- [Privacy Policy](https://sukedesign.de/legals.html#privacy): Privacy policy.
