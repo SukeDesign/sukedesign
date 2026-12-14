@@ -1,27 +1,23 @@
----
-# sukeDesign – Webdesign & Frontend Development aus Essen
-> Professionelle Webdesign-Dienstleistungen mit Fokus auf UI/UX-Design, WordPress-Entwicklung, responsive Websites und SEO-Optimierung. Ansässig in Essen, NRW. Spezialisiert auf lokale Unternehmen und nachhaltige Weblösungen.
+# sukeDesign
 
-sukeDesign ist eine Webdesign-Agentur aus Essen, die sich auf **UI/UX-Design**, **WordPress-Entwicklung**, **responsive Websites** und **SEO-Optimierung** spezialisiert hat. Die Zielgruppe sind lokale Unternehmen, Startups und Selbstständige in Essen und Umgebung, die Wert auf benutzerfreundliche, performante und suchmaschinenoptimierte Websites legen. Erwartet werden detaillierte Beschreibungen der Dienstleistungen, lokale Relevanz und technische Optimierungshinweise.
----
+> sukeDesign ist das Webdesign- und Frontend-Development-Angebot von Susana Pinho aus Essen (NRW). Leistungen: UI/UX-Design, responsive und barrierearme Websites, WordPress-Entwicklung sowie Performance- und SEO-Optimierung für Unternehmen und Selbstständige.
 
----
+Facts:
+- Anbieterin: Susana Pinho, Einzelunternehmerin
+- Standort: Schornstr. 17, 45128 Essen, Deutschland
+- Kontakt: mind@sukedesign.de, +49 176 234 88044
+- Sprache der Website: Englisch
 
-## Services
-- https://sukedesign.de/#services: Übersicht der Kernleistungen (UI/UX-Design, WordPress-Entwicklung, Performance-Optimierung, SEO).
-- https://sukedesign.de/#services: WordPress-Entwicklungsdienstleistungen inkl. Hosting-Empfehlungen.
-- https://sukedesign.de/#services: SEO-Optimierung für WordPress-Websites mit Fokus auf lokale Suchanfragen.
-- https://sukedesign.de/#services: Benutzerfreundliche Oberflächen für Websites und Anwendungen.
-- https://sukedesign.de/#services: Erstellung mobilerfreundlicher Websites mit Fokus auf Core Web Vitals.
+## Leistungen
+- [Web Design (UI/UX)](https://sukedesign.de/#services): Wireframes, interaktive Prototypen und Design Systems für klare, markengerechte Oberflächen.
+- [Frontend Development](https://sukedesign.de/#services): Responsive, barrierearme Websites (WCAG) mit modernen Frontend-Technologien.
+- [WordPress & Custom Website Builds](https://sukedesign.de/#services): Individuelle WordPress-Themes und maßgeschneiderte Websites.
+- [Performance, SEO & Optimization](https://sukedesign.de/#services): Optimierung von Layout, Assets, SEO-Struktur und Core Web Vitals.
 
----
-## Work & Referenzen
-- https://sukedesign.de/#work: Referenzprojekte und Beispiele für umgesetzte Webdesign-Projekte.
-- https://sukedesign.de/#work: Übersicht der Arbeitsweise und Philosophie hinter den Projekten.
+## Arbeitsweise
+- [Work](https://sukedesign.de/#work): Projektablauf (Research, Wireframes, Prototyping, Entwicklung, Feinschliff) und Qualitätsanspruch.
+- [FAQ](https://sukedesign.de/#faq): Antworten auf häufige Fragen zu Anbieterin, Leistungen, Zielgruppe und Kontakt.
 
----
-## Contact & Legal
-- https://sukedesign.de/#contact: Kontaktdaten (Adresse, Telefon, E-Mail) und Standort in Essen.
-- https://sukedesign.de/legals.html: Impressum mit Adresse (Schornstr. 17, 45128 Essen) und Betreiberin (Susana Pinho).
-- https://sukedesign.de/#contact: Häufige Fragen zu Dienstleistungen, Kosten und regionaler Abdeckung (z. B. "Arbeiten Sie auch mit Unternehmen aus Duisburg?").
-- https://sukedesign.de/legals.html: Datenschutzerklärung mit Informationen zu Cookies und Tracking.
+## Kontakt & Rechtliches
+- [Contact](https://sukedesign.de/#contact): Adresse (Ort), E-Mail und Telefon.
+- [Impressum / Legal Notice](https://sukedesign.de/legals.html): Betreiberin, Anschrift, Rechtsform, Haftung, Urheberrecht.
