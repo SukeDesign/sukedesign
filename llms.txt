@@ -1,23 +1,24 @@
 # sukeDesign
 
-> sukeDesign ist das Webdesign- und Frontend-Development-Angebot von Susana Pinho aus Essen (NRW). Leistungen: UI/UX-Design, responsive und barrierearme Websites, WordPress-Entwicklung sowie Performance- und SEO-Optimierung für Unternehmen und Selbstständige.
+> sukeDesign is the web design and frontend development business of Susana Pinho, based in Essen, North Rhine-Westphalia, Germany. Services: UI/UX design, responsive and accessible websites, WordPress development, and performance and SEO optimization for businesses and freelancers.
 
 Facts:
-- Anbieterin: Susana Pinho, Einzelunternehmerin
-- Standort: Schornstr. 17, 45128 Essen, Deutschland
-- Kontakt: mind@sukedesign.de, +49 176 234 88044
-- Sprache der Website: Englisch
+- Provider: Susana Pinho, sole proprietor
+- Location: Schornstr. 17, 45128 Essen, Germany
+- Contact: mind@sukedesign.de, +49 176 234 88044
+- Website language: English
 
-## Leistungen
-- [Web Design (UI/UX)](https://sukedesign.de/#services): Wireframes, interaktive Prototypen und Design Systems für klare, markengerechte Oberflächen.
-- [Frontend Development](https://sukedesign.de/#services): Responsive, barrierearme Websites (WCAG) mit modernen Frontend-Technologien.
-- [WordPress & Custom Website Builds](https://sukedesign.de/#services): Individuelle WordPress-Themes und maßgeschneiderte Websites.
-- [Performance, SEO & Optimization](https://sukedesign.de/#services): Optimierung von Layout, Assets, SEO-Struktur und Core Web Vitals.
+## Services
+- [Web Design (UI/UX)](https://sukedesign.de/#services): Wireframes, interactive prototypes and design systems for clear, on-brand interfaces.
+- [Frontend Development](https://sukedesign.de/#services): Responsive, accessible websites (WCAG) built with modern frontend technologies.
+- [WordPress & Custom Website Builds](https://sukedesign.de/#services): Custom WordPress themes and tailor-made websites.
+- [Performance, SEO & Optimization](https://sukedesign.de/#services): Optimization of layout, assets, SEO structure and Core Web Vitals.
 
-## Arbeitsweise
-- [Work](https://sukedesign.de/#work): Projektablauf (Research, Wireframes, Prototyping, Entwicklung, Feinschliff) und Qualitätsanspruch.
-- [FAQ](https://sukedesign.de/#faq): Antworten auf häufige Fragen zu Anbieterin, Leistungen, Zielgruppe und Kontakt.
+## How I work
+- [Work](https://sukedesign.de/#work): Project process (research, wireframes, prototyping, development, refinement) and quality standards.
+- [FAQ](https://sukedesign.de/#faq): Answers to common questions about the provider, services, target clients and contact.
 
-## Kontakt & Rechtliches
-- [Contact](https://sukedesign.de/#contact): Adresse (Ort), E-Mail und Telefon.
-- [Impressum / Legal Notice](https://sukedesign.de/legals.html): Betreiberin, Anschrift, Rechtsform, Haftung, Urheberrecht.
+## Contact & legal
+- [Contact](https://sukedesign.de/#contact): Location, email and telephone.
+- [Legal Notice (Impressum)](https://sukedesign.de/legals.html#impressum): Operator, address, legal form, liability, copyright.
+- [Privacy Policy](https://sukedesign.de/legals.html#privacy): Privacy policy (currently a draft).
