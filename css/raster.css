@@ -938,3 +938,112 @@ a {
 .legal strong {
   color: var(--ink);
 }
+
+/* 15 Referenz-Slider ------------------------------------------------------
+   Volle Breite, natives Scrollen mit Snap (Wischen, Trackpad, Pfeiltasten).
+   Buttons und Zähler: js/raster.js, Abschnitt 7. */
+
+.ref-slider {
+  --ref-pad: max(var(--site-pad), calc((100vw - 1440px) / 2 + var(--site-pad)));
+}
+.ref-track {
+  display: flex;
+  gap: 1rem;
+  padding-inline: var(--ref-pad);
+  scroll-padding-inline: var(--ref-pad);
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.ref-track::-webkit-scrollbar {
+  display: none;
+}
+.ref-track:focus-visible {
+  outline: 2px solid var(--red-bright);
+  outline-offset: 4px;
+}
+.ref-card {
+  flex: 0 0 min(86vw, 46rem);
+  scroll-snap-align: start;
+}
+.ref-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.ref-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  background: #1c1f20;
+}
+.ref-body {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  column-gap: 0.75rem;
+  row-gap: 0.5rem;
+  padding-block: 1rem 1.25rem;
+  border-bottom: 1px solid rgb(232 233 232 / 0.25);
+}
+.ref-num {
+  grid-row: 1;
+  color: var(--red-bright);
+}
+.ref-title {
+  grid-row: 1;
+  grid-column: 2;
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.05;
+}
+.ref-meta,
+.ref-text {
+  grid-column: 2;
+}
+.ref-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgb(232 233 232 / 0.65);
+}
+.ref-text {
+  color: rgb(232 233 232 / 0.8);
+  line-height: 1.5;
+}
+.ref-link:hover .ref-title,
+.ref-link:focus-visible .ref-title {
+  color: var(--red-bright);
+}
+.ref-link:focus-visible {
+  outline: 2px solid var(--red-bright);
+  outline-offset: 4px;
+}
+.ref-controls {
+  padding-top: 2rem;
+}
+.ref-btn {
+  min-width: 3rem;
+  justify-content: center;
+  padding-inline: 0.75rem;
+}
+.ref-btn:disabled {
+  opacity: 0.35;
+  pointer-events: none;
+}
+.ref-count {
+  margin-left: 0.75rem;
+  color: rgb(232 233 232 / 0.65);
+}
+
+@media (min-width: 768px) {
+  .ref-track {
+    gap: 1.5rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .ref-track {
+    scroll-behavior: smooth;
+  }
+}

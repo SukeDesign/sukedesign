@@ -138,4 +138,57 @@
       });
     });
   });
+  /* 7 Referenz-Slider — Buttons, Zähler ---------------------------------- */
+  $$('[data-slider]').forEach(function (slider) {
+    var section = slider.parentElement;
+    var track = $('.ref-track', slider);
+    var cards = $$('.ref-card', track);
+    var prev = $('[data-slider-prev]', section);
+    var next = $('[data-slider-next]', section);
+    var current = $('[data-slider-current]', section);
+    if (!track || !cards.length) return;
+
+    var offset = function (i) { return cards[i].offsetLeft - cards[0].offsetLeft; };
+    var index = function () {
+      var best = 0, dist = Infinity;
+      cards.forEach(function (card, i) {
+        var d = Math.abs(offset(i) - track.scrollLeft);
+        if (d < dist) { dist = d; best = i; }
+      });
+      return best;
+    };
+    var update = function () {
+      var atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+      var i = atEnd ? cards.length - 1 : index();
+      if (current) current.textContent = ('0' + (i + 1)).slice(-2);
+      if (prev) prev.disabled = track.scrollLeft <= 2;
+      if (next) next.disabled = atEnd;
+    };
+    var go = function (dir) {
+      var i = Math.max(0, Math.min(cards.length - 1, index() + dir));
+      track.scrollTo({ left: offset(i), behavior: 'smooth' });
+    };
+    if (prev) prev.addEventListener('click', function () { go(-1); });
+    if (next) next.addEventListener('click', function () { go(1); });
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+    });
+    window.addEventListener('resize', update);
+    update();
+  });
+
+  /* 8 work.html#projekt — verlinktes Projekt direkt öffnen -------------- */
+  if (items.length && location.hash.length > 1) {
+    var target = doc.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (target && target.classList.contains('work-item')) {
+      items.forEach(function (other) {
+        var on = other === target;
+        other.classList.toggle('is-active', on);
+        $('.work-btn', other).setAttribute('aria-expanded', String(on));
+      });
+    }
+  }
+
 })();
