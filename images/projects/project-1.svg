@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Placeholder cover: Corporate Website">
+  <rect width="1600" height="1000" fill="#111314"/>
+  <rect x="96" y="70" width="48" height="48" rx="24" fill="#C42F18"/>
+  <rect x="1120" y="85" width="96" height="18" rx="9" fill="#E8E9E8" opacity="0.5"/>
+  <rect x="1264" y="85" width="96" height="18" rx="9" fill="#E8E9E8" opacity="0.5"/>
+  <rect x="1408" y="85" width="96" height="18" rx="9" fill="#E8E9E8" opacity="0.5"/>
+  <rect x="96" y="250" width="608" height="70" fill="#E8E9E8"/>
+  <rect x="96" y="350" width="464" height="70" fill="#E8E9E8"/>
+  <rect x="96" y="490" width="432" height="20" rx="10" fill="#E8E9E8" opacity="0.45"/>
+  <rect x="96" y="540" width="352" height="20" rx="10" fill="#E8E9E8" opacity="0.45"/>
+  <rect x="96" y="630" width="224" height="75" rx="37.5" fill="#C42F18"/>
+  <rect x="864" y="210" width="640" height="520" rx="18" fill="#3B3E40"/>
+  <rect x="1088" y="358" width="192" height="192" rx="96" fill="#C42F18"/>
+  <rect x="96" y="830" width="432" height="200" rx="18" fill="#3B3E40"/>
+  <rect x="584" y="830" width="432" height="200" rx="18" fill="#3B3E40"/>
+  <rect x="1072" y="830" width="432" height="200" rx="18" fill="#3B3E40"/>
+</svg>

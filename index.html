@@ -1,218 +1,443 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Web Design & Frontend Development in Essen, Germany | sukeDesign</title>
-    <meta name="description" content="sukeDesign – web designer and frontend developer based in Essen, Germany. UI/UX design, WordPress development, responsive websites, performance and SEO optimization for businesses and freelancers.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SUKE DESIGN – Webdesign, Frontend &amp; KI-Management aus Essen</title>
+    <meta name="keywords" content="sukedesign, webdesign, frontend, ki-management, marketing-analyse, Essen, Susana Pinho">
+    <meta name="description" content="SUKE DESIGN – Webdesign, Frontend-Entwicklung und KI-Management mit Marketing-Analyse für Gründer:innen und CEOs. Persönlich aus Essen.">
+    <meta name="theme-color" content="#e8e9e8">
     <link rel="icon" type="image/png" href="images/favicon.png">
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.min.css?1.02">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/raster.css">
 
     <link rel="canonical" href="https://sukedesign.de/">
-
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="author" content="Susana Pinho">
 
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="sukeDesign">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="sukeDesign – Web Design & Frontend Development in Essen">
-    <meta property="og:description" content="Web designer and frontend developer based in Essen, Germany. UI/UX design, WordPress, responsive websites, performance and SEO.">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:title" content="SUKE DESIGN – Webdesign, Frontend &amp; KI-Management">
+    <meta property="og:description" content="Webdesign, Frontend und KI-Management mit Marketing-Analyse – für Gründer:innen und CEOs. Persönlich aus Essen.">
     <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="sukeDesign – web design and frontend development in Essen, Germany">
     <meta property="og:url" content="https://sukedesign.de/">
-
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="sukeDesign – Web Design & Frontend Development in Essen">
-    <meta name="twitter:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
-    <meta name="google-site-verification" content="ZOjwX5hrISt6VXDVQqPy5uhJh35n5JVHeM3oIPVTAA0" />
+    <meta name="google-site-verification" content="ZOjwX5hrISt6VXDVQqPy5uhJh35n5JVHeM3oIPVTAA0">
 </head>
 <body>
-    <div class="position-relative bg-dark text-white">
-        <div class="row gx-0">
-            <header class="col-12 col-lg">
-                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-                    <div class="wrapper">
-                        <a class="navbar-brand text-decoration-none" href="index.html">
-                            <h1>Suke <span class="accent">Design</span></h1>
-                            <small>Web Design & Frontend Development</small>
-                        </a>
-                        <button class="collapsed navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="top-bar"></span>
-                            <span class="middle-bar"></span>
-                            <span class="bottom-bar"></span>
-                        </button>
-                        <div class="collapse navbar-collapse" id="navigation">
-                            <ul class="navbar-nav flex-lg-column mt-lg-5">
-                                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-                                <li class="nav-item"><a class="nav-link" href="#work">Work</a></li>
-                                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                            </ul>
+    <a class="visually-hidden-focusable skip-link" href="#main">Zum Inhalt springen</a>
+
+    <!-- Pfeil-Icon, wiederverwendet mit <use href="#i-arrow"> -->
+    <svg class="position-absolute" width="0" height="0" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M3.5 12.5l9-9M5.5 3.5h7v7"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header sticky-top">
+        <div class="container-fluid site-container d-flex flex-wrap align-items-center justify-content-between column-gap-4">
+            <a class="brand" href="#top" aria-label="SUKE DESIGN – zum Seitenanfang">Suke <span class="brand-design">Design</span></a>
+            <nav class="nav main-nav t-label" id="mainNav" aria-label="Hauptnavigation">
+                <a class="nav-link" href="#leistungen">Leistungen</a>
+                <a class="nav-link" href="#projekte">Projekte</a>
+                <a class="nav-link" href="#ablauf">Ablauf</a>
+                <a class="nav-link" href="#faq">FAQ</a>
+                <a class="nav-link" href="#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Hero -->
+        <section class="hero container-fluid site-container" id="top">
+            <div class="d-flex flex-wrap justify-content-between column-gap-4 row-gap-1 t-label">
+                <p class="mb-0">Susana Pinho — Webdesign, Frontend &amp; KI-Management</p>
+                <p class="mb-0">Essen, Deutschland</p>
+            </div>
+
+            <h1 class="t-display hero-title">
+                <span>Webdesign</span>
+                <span><span class="amp">&amp;</span> Frontend</span>
+                <span><span class="amp">+</span> KI</span>
+            </h1>
+
+            <div class="hero-meta">
+                <div class="row gx-3 gx-md-4 gy-4">
+                    <figure class="col-12 col-md-2 d-flex d-md-block align-items-end gap-3 mb-0">
+                        <img class="portrait" src="images/dyn/suke.webp" width="240" height="240" alt="Porträt von Susana Pinho, Webdesignerin und Frontend-Entwicklerin in Essen">
+                        <figcaption class="t-label mt-md-3">Susana — Essen, DE</figcaption>
+                    </figure>
+                    <p class="col-12 col-md-6 offset-md-1 t-lead mb-0">
+                        Ich baue Websites, die Ihr Marketing messbar verbessern — mit Premium-Design, schnellem Code, KI-Management und einer ehrlichen Marketing-Analyse.
+                    </p>
+                    <div class="col-12 col-md-3 align-self-end hero-links t-label">
+                        <a href="#projekte">Ausgewählte Projekte <svg class="arrow arrow-down" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a href="#kontakt">Kostenlose Analyse <svg class="arrow arrow-right" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leistungen -->
+        <section class="section" id="leistungen">
+            <div class="container-fluid site-container">
+                <div class="row gx-3 gx-md-4 gy-5">
+                    <div class="col-12 col-md-4">
+                        <h2 class="t-display section-title section-title-sticky" data-reveal>Leistungen</h2>
+                    </div>
+                    <div class="col-12 col-md-8">
+                        <ul class="list-unstyled rule-list mb-0" role="list">
+                            <li class="subgrid-8" data-reveal>
+                                <h3 class="span-3">Marketing-Analyse</h3>
+                                <div class="span-5">
+                                    <p>Ich prüfe Website, Zielgruppe und Kanäle und zeige Ihnen, wo Budget versickert und wo der größte Hebel liegt. Sie erhalten eine konkrete Roadmap — priorisiert nach Wirkung, nicht nach Aufwand.</p>
+                                    <p class="t-label">Website-Audit / Funnel / Roadmap</p>
+                                </div>
+                            </li>
+                            <li class="subgrid-8" data-reveal>
+                                <h3 class="span-3">Webdesign (UI/UX)</h3>
+                                <div class="span-5">
+                                    <p>Klare, moderne und intuitive Oberflächen mit Fokus auf Verständlichkeit, Nutzbarkeit und Markenidentität. Von Wireframes über klickbare Prototypen bis zum Design-System.</p>
+                                    <p class="t-label">Wireframes / Prototypen / Design-Systeme</p>
+                                </div>
+                            </li>
+                            <li class="subgrid-8" data-reveal>
+                                <h3 class="span-3">Frontend-Entwicklung</h3>
+                                <div class="span-5">
+                                    <p>Responsive, barrierefreie Websites (<abbr title="Web Content Accessibility Guidelines">WCAG</abbr>-konform), schlank und schnell programmiert. Wartbarer Code, der mit Ihrem Unternehmen mitwächst.</p>
+                                    <p class="t-label">Responsive / WCAG / Bootstrap</p>
+                                </div>
+                            </li>
+                            <li class="subgrid-8" data-reveal>
+                                <h3 class="span-3">KI-Management</h3>
+                                <div class="span-5">
+                                    <p>Ich führe KI sinnvoll in Ihre Abläufe ein — von Content- und Analyse-Workflows bis zu Automatisierungen, die Ihrem Team Zeit zurückgeben. Mit klaren Regeln, Datenschutz und menschlicher Kontrolle.</p>
+                                    <p class="t-label">Workflows / Automatisierung / Leitplanken</p>
+                                </div>
+                            </li>
+                            <li class="subgrid-8" data-reveal>
+                                <h3 class="span-3">Performance, SEO &amp; GEO</h3>
+                                <div class="span-5">
+                                    <p>Schnelle, sauber strukturierte Websites schlagen langsame. Ich optimiere Layout, Assets, SEO-Struktur und Core Web Vitals — damit Sie bei Google und in KI-Antworten gefunden werden und mehr Besucher zu Anfragen werden.</p>
+                                    <p class="t-label">Core Web Vitals / SEO / GEO</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projekte -->
+        <section class="section" id="projekte">
+            <div class="container-fluid site-container">
+                <div class="section-head">
+                    <div class="row gx-3 gx-md-4 gy-4 align-items-end">
+                        <div class="col-12 col-md-7">
+                            <h2 class="t-display section-title" data-reveal>Ausgewählte Projekte <sup>(05)</sup></h2>
+                        </div>
+                        <div class="col-12 col-md-5">
+                            <p class="mb-0" data-reveal>Jedes Projekt folgt einem klaren Prozess: Analyse, Wireframes, Prototyp, Entwicklung und Feinschliff. Die folgenden Beispiele sind Konzeptarbeiten — echte Referenzen folgen nach Freigabe.</p>
                         </div>
                     </div>
-                </nav>
-                <section class="copyright">
-                    <div class="px-5 py-2 p-lg-5 bg-dark">
-                        &copy; 2026 Suke Design - <a href="legals.html">Imprint &amp; Privacy Policy</a>
+                </div>
+
+                <!--
+                    PROJEKTE — ein <li class="work-item"> pro Projekt.
+                    Echtes Projekt eintragen: Titel/Art/Jahr im <button>, Cover-Bild (src, 1600 × 1000 px),
+                    Zusammenfassung und Fakten anpassen. Live-Link: "work-soon"-Absatz löschen und einen
+                    <a class="btn btn-raster btn-raster-solid" href="..."> einsetzen. Bei geänderter Anzahl
+                    die "(05)" oben anpassen. Das Element mit "is-active" ist beim Laden geöffnet.
+                -->
+                <ol class="list-unstyled work-list mb-0" role="list">
+
+                    <li class="work-item is-active">
+                        <button class="work-btn" type="button" aria-expanded="true" aria-controls="project-1">
+                            <span class="work-num">01</span>
+                            <span class="t-display work-title">CMS Webseite</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Konzept — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-1">
+                            <img class="work-cover" src="images/projects/project-1.svg" width="1600" height="1000" alt="Vorschau: CMS Webseite">
+                            <p class="work-summary">Eine klar strukturierte Firmenwebsite mit eigenen Leistungsseiten, ruhiger Bildsprache und einem Redaktionssystem, das das Team selbst bedienen kann.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Firmenwebsite</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>UI/UX / Frontend / SEO</dd>
+                            </dl>
+                            <div class="work-link">
+                                <p class="t-label work-soon">Live-Link folgt</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-2">
+                            <span class="work-num">02</span>
+                            <span class="t-display work-title">Landingpage</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Kampagne — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-2">
+                            <img class="work-cover" src="images/projects/project-2.svg" width="1600" height="1000" alt="Vorschau: Landingpage">
+                            <p class="work-summary">Ein fokussierter One-Pager mit einem einzigen Ziel: das Angebot schnell erklären und zu genau einem Call-to-Action führen.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Kampagne</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>UI/UX / Frontend / Performance</dd>
+                            </dl>
+                            <div class="work-link">
+                                <p class="t-label work-soon">Live-Link folgt</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-3">
+                            <span class="work-num">03</span>
+                            <span class="t-display work-title">Marketing-Analyse</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Audit — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-3">
+                            <img class="work-cover" src="images/projects/project-3.svg" width="1600" height="1000" alt="Vorschau: Marketing-Analyse">
+                            <p class="work-summary">Funnel-Audit für einen Online-Dienstleister: Wo gehen Interessenten verloren, und welche Maßnahme bringt am schnellsten Wirkung?</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Audit</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>Analyse / Roadmap / Tracking</dd>
+                            </dl>
+                            <div class="work-link">
+                                <p class="t-label work-soon">Fallstudie folgt</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-4">
+                            <span class="work-num">04</span>
+                            <span class="t-display work-title">KI-Workflow</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Automatisierung — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-4">
+                            <img class="work-cover" src="images/projects/project-4.svg" width="1600" height="1000" alt="Vorschau: KI-Workflow">
+                            <p class="work-summary">Wiederkehrende Aufgaben in Content und Anfragen-Bearbeitung automatisiert — Entscheidungen bleiben beim Menschen, Datenschutz-Leitplanken inklusive.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Automatisierung</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>KI-Management / Workflows / Schulung</dd>
+                            </dl>
+                            <div class="work-link">
+                                <p class="t-label work-soon">Fallstudie folgt</p>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-5">
+                            <span class="work-num">05</span>
+                            <span class="t-display work-title">Website-Relaunch</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Relaunch — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-5">
+                            <img class="work-cover" src="images/projects/project-5.svg" width="1600" height="1000" alt="Vorschau: Website-Relaunch">
+                            <p class="work-summary">Eine bestehende Website von Grund auf neu gedacht: neue Struktur, klarere Typografie, barrierefreie Komponenten und schnellere Seiten.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Relaunch</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>Redesign / Barrierefreiheit / Core Web Vitals</dd>
+                            </dl>
+                            <div class="work-link">
+                                <p class="t-label work-soon">Live-Link folgt</p>
+                            </div>
+                        </div>
+                    </li>
+
+                </ol>
+            </div>
+        </section>
+
+        <!-- Ablauf -->
+        <section class="section" id="ablauf">
+            <div class="container-fluid site-container">
+                <div class="section-head">
+                    <div class="row gx-3 gx-md-4 gy-4 align-items-end">
+                        <div class="col-12 col-md-7">
+                            <h2 class="t-display section-title" data-reveal>Ablauf</h2>
+                        </div>
+                        <div class="col-12 col-md-4 offset-md-1">
+                            <p class="mb-0" data-reveal>Fünf Schritte, immer in dieser Reihenfolge. Sie sehen in jeder Phase Ergebnisse und entscheiden mit mir gemeinsam, wie es weitergeht.</p>
+                        </div>
                     </div>
-                </section>
-            </header>
-            <main class="col-12 col-lg" data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="50">
-                <section id="home">
-                    <div class="hero">
-                        <img src="images/dyn/suke.webp" width="240" height="240" alt="Susana Pinho, web designer and frontend developer in Essen, Germany">
+                </div>
+
+                <ol class="list-unstyled row row-cols-1 row-cols-md-5 g-0 process-list mb-0" role="list">
+                    <li class="col process-step" data-reveal>
+                        <span class="process-num">1</span>
+                        <div>
+                            <h3>Analyse</h3>
+                            <p>Ziele, Zielgruppe, Zahlen und Wettbewerb. Erst verstehen, was die Website leisten muss.</p>
+                        </div>
+                    </li>
+                    <li class="col process-step" data-reveal>
+                        <span class="process-num">2</span>
+                        <div>
+                            <h3>Wireframes</h3>
+                            <p>Struktur vor Styling: Seitenaufbau und Nutzerwege als einfache Skizzen.</p>
+                        </div>
+                    </li>
+                    <li class="col process-step" data-reveal>
+                        <span class="process-num">3</span>
+                        <div>
+                            <h3>Prototyp</h3>
+                            <p>Klickbare Entwürfe, damit Entscheidungen fallen, bevor Code entsteht.</p>
+                        </div>
+                    </li>
+                    <li class="col process-step" data-reveal>
+                        <span class="process-num">4</span>
+                        <div>
+                            <h3>Entwicklung</h3>
+                            <p>Responsiver, barrierefreier Frontend-Code — oder ein WordPress-Theme, das Sie selbst pflegen.</p>
+                        </div>
+                    </li>
+                    <li class="col process-step" data-reveal>
+                        <span class="process-num">5</span>
+                        <div>
+                            <h3>Optimierung</h3>
+                            <p>Tests auf echten Geräten, Feinschliff bei Performance, SEO & GEO, danach messen und verbessern.</p>
+                        </div>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- Was Sie erwarten können -->
+        <section class="section section-dark">
+            <div class="container-fluid site-container">
+                <div class="row gx-3 gx-md-4 gy-5">
+                    <div class="col-12 col-md-4">
+                        <h2 class="t-display section-title section-title-sticky" data-reveal>Was Sie erwarten können</h2>
                     </div>
-                </section>
-                <section id="services" class="services">
-                    <div class="p-5">
-                        <h2 class="my-5">Services</h2>
-                        <h3>Web Design (UI/UX)</h3>
-                        <p>
-                            I create clean, modern, and <span class="accent">intuitive user interfaces</span> that focus on clarity, usability, and brand identity. My process includes wireframes, interactive prototypes, and design systems that ensure visual consistency and a smooth user experience across all devices.
-                        </p>
-                        <h3>Frontend Development</h3>
-                        <p>
-                            I develop <span class="accent">responsive</span>, accessible websites (<abbr title="Web Content Accessibility Guidelines">WCAG</abbr> Conform) using modern frontend technologies & frameworks. My code is optimized for speed, maintainability, and long-term scalability.
-                        </p>
-                        <h3>WordPress & Custom Website Builds</h3>
-                        <p>
-                            From custom WordPress themes to fully tailored websites, I build flexible and <span class="accent">easy-to-manage solutions</span>. Whether you need a portfolio, a business website, or a scalable content platform, I deliver robust architecture and a seamless editing experience.
-                        </p>
-                        <h3>Performance, SEO & Optimization</h3>
-                        <p>
-                            Fast-loading, well-structured websites outperform slow ones. I optimize layout, assets, SEO structure, and Core Web Vitals to improve search ranking, user retention, and conversion rates.
-                        </p>
-                    </div>
-                </section>
-                <!-- FAQ Section -->
-                <section id="faq" class="faq">
-                    <div class="p-5">
-                        <h2 class="my-5">FAQ</h2>
-                        <h3>Who is behind sukeDesign?</h3>
-                        <p>sukeDesign is the web design and frontend development business of Susana Pinho, based in Essen, Germany. She works as a sole proprietor.</p>
-                        <h3>Which services does sukeDesign offer?</h3>
-                        <p>Web design (UI/UX), responsive and accessible frontend development, WordPress themes and custom website builds, as well as performance and SEO optimization including Core Web Vitals.</p>
-                        <h3>Who are the services for?</h3>
-                        <p>Companies and self-employed people who need a corporate website, landing page, portfolio, content platform or a complete redesign.</p>
-                        <h3>How does a project work?</h3>
-                        <p>Each project follows a clear process: research, wireframes, prototyping, development and refinement.</p>
-                        <h3>How can I get in touch?</h3>
-                        <p>By email at mind [at] sukedesign [dot] de or by phone at +49 176 234 88044. See the <a href="#contact"><span class="accent">contact section</span></a> for details.</p>
-                    </div>
-                </section>
-                <!-- Work Section -->
-                <section id="work" class="diagonal">
-                    <div class="p-5">
-                        <h2 class="my-5">Work</h2>
-                        <h3>A blend of design and technology</h3>
-                        <p>                     
-                            The intersection of creativity and technical expertise. I design and build websites that not only look great but deliver measurable impact — from <span class="accent">improved conversions</span> to better user engagement.
-                        </p>
-                        <h3>Selected Projects</h3>
-                        <p>
-                            Each project highlights a clear design process: research, wireframes, prototyping, development, and refinement. I focus on usability, modern aesthetics, and efficient code to create meaningful digital experiences.
-                        </p>
-                        <h3>What you can expect</h3>
-                        <ul>
-                            <li>Clean and minimal design with attention to detail</li>
-                            <li>Mobile-first layouts that adapt to every screen</li>
-                            <li><span class="accent">High-performance</span> frontend implementations</li>
-                            <li>Clear typography, spacing, and visual hierarchy</li>
-                            <li>Scalable components and design systems</li>
+                    <div class="col-12 col-md-8">
+                        <ul class="list-unstyled expect-list mb-0" role="list">
+                            <li data-reveal>Entscheidungen auf Datenbasis — jede Empfehlung hat ein Warum</li>
+                            <li data-reveal>Eine Ansprechperson für Strategie, Design und Code</li>
+                            <li data-reveal>Mobile-first Layouts, die sich jedem Bildschirm anpassen</li>
+                            <li data-reveal>Schnelle, barrierefreie und datenschutzbewusste Umsetzung</li>
+                            <li data-reveal>Skalierbare Komponenten, die mit Ihrem Unternehmen wachsen</li>
                         </ul>
-                        <h3>Designed to solve real problems</h3>
-                        <p>
-                            Whether it's a corporate website, a landing page, a portfolio, or a complete redesign, my work is built around the needs of the user and the goals of the business.
-                        </p>
+                        <div class="subgrid-8 expect-note" data-reveal>
+                            <h3 class="span-3 t-label">Gebaut für echte Ziele</h3>
+                            <p class="span-5">Ob Unternehmenswebsite, Landingpage oder kompletter Relaunch: Meine Arbeit richtet sich nach den Bedürfnissen Ihrer Kund:innen und den Zielen Ihres Unternehmens.</p>
+                        </div>
                     </div>
-                </section>
-                <!-- Contact Section -->
-                <section id="contact" class="contact">
-                    <div class="p-5">
-                        <h2 class="mb-5">Contact</h2>
-                        <p>
-                            <strong>Address:</strong> 45128 Essen
-                        </p>
-                        <p><strong>Email:</strong> <a href="mailto:mind@sukedesign.de?subject=Website%20SukeDesign"> mind [at] sukedesign [dot] de</a></p>
-                        <p><strong>Telephone:</strong> <a href="tel:004917623488044">+49 176 234 88044</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section" id="faq">
+            <div class="container-fluid site-container">
+                <div class="row gx-3 gx-md-4 gy-5">
+                    <div class="col-12 col-md-4">
+                        <h2 class="t-display section-title section-title-sticky" data-reveal>FAQ</h2>
                     </div>
-                </section>
-            </main>
+                    <div class="col-12 col-md-8">
+                        <div class="faq-list" data-reveal>
+                            <details open>
+                                <summary>Was beinhaltet die kostenlose Marketing-Analyse?</summary>
+                                <p>Ich schaue mir Website, Positionierung und wichtigste Kanäle an und zeige Ihnen in einem kurzen Gespräch die drei größten Hebel für mehr Anfragen. Unverbindlich und ohne Verkaufsdruck.</p>
+                            </details>
+                            <details>
+                                <summary>Für wen ist das Angebot gedacht?</summary>
+                                <p>Für Gründer:innen, CEOs und Selbstständige, die Website und Marketing professionalisieren wollen: Start-ups, Dienstleister, Berater:innen und kleine bis mittlere Unternehmen.</p>
+                            </details>
+                            <details>
+                                <summary>Wie lange dauert ein Projekt?</summary>
+                                <p>Eine Landingpage ist typischerweise in etwa zwei Wochen live, eine komplette Website in vier bis acht Wochen — je nach Umfang und davon, wie schnell Inhalte und Feedback vorliegen.</p>
+                            </details>
+                            <details>
+                                <summary>Wie setzen Sie KI ein, und was passiert mit meinen Daten?</summary>
+                                <p>KI unterstützt Analyse, Content und Abläufe — Entscheidungen und Freigaben bleiben bei Ihnen. Gemeinsam legen wir fest, welche Daten verwendet werden dürfen, und achten auf DSGVO-konforme Setups.</p>
+                            </details>
+                            <details>
+                                <summary>Kann ich meine Website später selbst pflegen?</summary>
+                                <p>Ja. Auf Wunsch baue ich ein WordPress-Setup oder eine leicht verständliche Struktur, mit der Sie Inhalte selbst ändern. Alternativ übernehme ich die Pflege.</p>
+                            </details>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontakt -->
+        <section class="section-contact" id="kontakt">
+            <div class="container-fluid site-container">
+                <p class="t-label mb-0">Kontakt</p>
+                <h2 class="contact-question">Bereit, Ihre Marketingstrategie messbar zu verbessern?</h2>
+                <a class="t-display contact-mail" href="mailto:mind@sukedesign.de?subject=Kostenlose%20Marketing-Analyse">Jetzt Analyse anfragen</a>
+
+                <div class="contact-meta t-label">
+                    <div class="row gx-3 gx-md-4 gy-4">
+                        <div class="col-6 col-md-3">
+                            <p class="contact-key">Telefon</p>
+                            <p><a class="link-underline-hover" href="tel:+4917623488044">+49 176 234 88044</a></p>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <p class="contact-key">Standort</p>
+                            <p>45128 Essen, Deutschland</p>
+                        </div>
+                        <div class="col-12 col-md-3 offset-md-3 text-md-end">
+                            <button class="btn btn-raster btn-raster-light" type="button" data-copy="mind@sukedesign.de">
+                                <span aria-live="polite">E-Mail-Adresse kopieren</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-fluid site-container d-flex flex-wrap align-items-center justify-content-between gap-3 t-label">
+            <p class="mb-0">&copy; <span id="year">2026</span> Suke Design</p>
+            <a class="link-underline-hover" href="legals.html">Impressum &amp; Datenschutz</a>
+            <a class="d-inline-flex align-items-center gap-2" href="#top">Nach oben <svg class="arrow arrow-up" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
-    </div>
-    <script src="js/bootstrap.bundle.min.js"></script>
+    </footer>
+
+    <script src="js/raster.js" defer></script>
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "WebSite",
-                "@id": "https://sukedesign.de/#website",
-                "url": "https://sukedesign.de/",
-                "name": "sukeDesign",
-                "inLanguage": "en",
-                "publisher": { "@id": "https://sukedesign.de/#business" }
-            },
-            {
-                "@type": "ProfessionalService",
-                "@id": "https://sukedesign.de/#business",
-                "name": "sukeDesign",
-                "description": "Web design and frontend development in Essen, Germany: UI/UX design, responsive and accessible websites, WordPress development, performance and SEO optimization.",
-                "url": "https://sukedesign.de/",
-                "logo": "https://sukedesign.de/images/logo-suke.png",
-                "image": "https://sukedesign.de/images/dyn/suke-og-1200x630.webp",
-                "email": "mind@sukedesign.de",
-                "telephone": "+49-176-23488044",
-                "founder": { "@id": "https://sukedesign.de/#susana-pinho" },
-                "address": {
-                    "@type": "PostalAddress",
-                    "streetAddress": "Schornstr. 17",
-                    "postalCode": "45128",
-                    "addressLocality": "Essen",
-                    "addressRegion": "NRW",
-                    "addressCountry": "DE"
-                },
-                "areaServed": [
-                    { "@type": "City", "name": "Essen" },
-                    { "@type": "AdministrativeArea", "name": "North Rhine-Westphalia" },
-                    { "@type": "Country", "name": "Germany" }
-                ],
-                "knowsLanguage": ["de", "en", "pt"],
-                "hasOfferCatalog": {
-                    "@type": "OfferCatalog",
-                    "name": "Services",
-                    "itemListElement": [
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web Design (UI/UX)", "description": "Wireframes, interactive prototypes and design systems." } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Frontend Development", "description": "Responsive, accessible websites (WCAG) built with modern frontend technologies." } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "WordPress & Custom Website Builds", "description": "Custom WordPress themes and tailor-made websites." } },
-                        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Performance, SEO & Optimization", "description": "Optimization of layout, assets, SEO structure and Core Web Vitals." } }
-                    ]
-                }
-            },
-            {
-                "@type": "Person",
-                "@id": "https://sukedesign.de/#susana-pinho",
-                "name": "Susana Pinho",
-                "jobTitle": "Web Designer & Frontend Developer",
-                "worksFor": { "@id": "https://sukedesign.de/#business" },
-                "url": "https://sukedesign.de/",
-                "image": "https://sukedesign.de/images/dyn/suke.webp",
-                "knowsAbout": ["Web design", "UI/UX design", "Frontend development", "WordPress", "SEO", "Core Web Vitals", "Web accessibility"]
-            },
-            {
-                "@type": "FAQPage",
-                "mainEntity": [
-                    { "@type": "Question", "name": "Who is behind sukeDesign?", "acceptedAnswer": { "@type": "Answer", "text": "sukeDesign is the web design and frontend development business of Susana Pinho, based in Essen, Germany. She works as a sole proprietor." } },
-                    { "@type": "Question", "name": "Which services does sukeDesign offer?", "acceptedAnswer": { "@type": "Answer", "text": "Web design (UI/UX), responsive and accessible frontend development, WordPress themes and custom website builds, as well as performance and SEO optimization including Core Web Vitals." } },
-                    { "@type": "Question", "name": "Who are the services for?", "acceptedAnswer": { "@type": "Answer", "text": "Companies and self-employed people who need a corporate website, landing page, portfolio, content platform or a complete redesign." } },
-                    { "@type": "Question", "name": "How does a project work?", "acceptedAnswer": { "@type": "Answer", "text": "Each project follows a clear process: research, wireframes, prototyping, development and refinement." } },
-                    { "@type": "Question", "name": "How can I get in touch?", "acceptedAnswer": { "@type": "Answer", "text": "By email at mind@sukedesign.de or by phone at +49 176 234 88044." } }
-                ]
-            }
-        ]
+        "@type": "ProfessionalService",
+        "name": "SUKE DESIGN",
+        "description": "Webdesign, Frontend-Entwicklung und KI-Management mit Marketing-Analyse in Essen.",
+        "founder": { "@type": "Person", "name": "Susana Pinho" },
+        "url": "https://sukedesign.de",
+        "email": "mind@sukedesign.de",
+        "telephone": "+49-176-23488044",
+        "address": { "@type": "PostalAddress", "streetAddress": "Schornstr. 17", "postalCode": "45128", "addressLocality": "Essen", "addressCountry": "DE" },
+        "areaServed": "DE",
+        "serviceType": ["Webdesign", "Frontend-Entwicklung", "KI-Management", "Marketing-Analyse", "SEO und GEO Optimierung"]
     }
     </script>
 </body>

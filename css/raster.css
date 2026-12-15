@@ -1,0 +1,933 @@
+/* ==========================================================================
+   sukeDesign — "Raster"
+   Custom layer on top of Bootstrap 5.3 (css/bootstrap.min.css).
+
+   01 Fonts        06 Hero            11 Contact
+   02 Tokens       07 Sections        12 Footer
+   03 Base         08 Lists           13 Grid overlay
+   04 Type         09 Work            14 Motion
+   05 Header       10 Process
+   ========================================================================== */
+
+/* 01 Fonts — self-hosted, no third-party requests ------------------------- */
+
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("../fonts/archivo-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Archivo";
+  font-style: normal;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+  src: url("../fonts/archivo-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("../fonts/jetbrains-mono-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url("../fonts/jetbrains-mono-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* 02 Tokens ---------------------------------------------------------------- */
+
+:root {
+  --paper: #e8e9e8;
+  --ink: #111314;
+  --ink-80: rgb(17 19 20 / 0.8);
+  --ink-65: rgb(17 19 20 / 0.65);
+  --ink-25: rgb(17 19 20 / 0.25);
+  --red: #c42f18;
+  --red-bright: #ec5136;
+
+  --site-pad: 1.25rem; /* page margin */
+  --gutter: 1rem; /* same as Bootstrap's gx-3 */
+  --header-h: 6.25rem; /* sticky header incl. the second nav row on small screens */
+
+  /* Bootstrap theme */
+  --bs-body-bg: var(--paper);
+  --bs-body-color: var(--ink);
+  --bs-body-font-family: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --bs-font-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --site-pad: 2.5rem;
+    --gutter: 1.5rem; /* same as Bootstrap's gx-md-4 */
+    --header-h: 3.5625rem;
+  }
+}
+
+/* 03 Base ------------------------------------------------------------------ */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--red);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+/* Bootstrap .container-fluid with the Raster page width and margins */
+.site-container {
+  max-width: 1440px;
+  padding-inline: var(--site-pad);
+}
+
+.skip-link:focus {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 1040;
+  padding: 0.75rem 1rem;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+/* Eight-column sub-grid that lines up with Bootstrap's twelve inside a .col-md-8 */
+.subgrid-8 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  row-gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .subgrid-8 {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    column-gap: var(--gutter);
+  }
+  .span-3 {
+    grid-column: span 3;
+  }
+  .span-5 {
+    grid-column: span 5;
+  }
+}
+
+/* 04 Type ------------------------------------------------------------------ */
+
+/* Small mono caption */
+.t-label {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Condensed display cut — Archivo's width axis at 62 % */
+.t-display {
+  font-stretch: 62%;
+  font-weight: 800;
+  line-height: 0.86;
+  text-transform: uppercase;
+}
+
+.t-lead {
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .t-lead {
+    font-size: 2rem;
+  }
+}
+
+.link-underline-hover:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.arrow {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  transition: transform 0.3s;
+}
+.arrow-right {
+  transform: rotate(45deg);
+}
+.arrow-down {
+  transform: rotate(135deg);
+}
+.arrow-up {
+  transform: rotate(-45deg);
+}
+
+/* Bootstrap .btn, Raster flavour */
+.btn-raster {
+  --bs-btn-padding-x: 1.25rem;
+  --bs-btn-padding-y: 0;
+  --bs-btn-font-family: var(--bs-font-monospace);
+  --bs-btn-font-size: 0.75rem;
+  --bs-btn-line-height: 1;
+  --bs-btn-border-radius: 0;
+  --bs-btn-color: var(--ink);
+  --bs-btn-border-color: var(--ink);
+  --bs-btn-hover-color: var(--paper);
+  --bs-btn-hover-bg: var(--ink);
+  --bs-btn-hover-border-color: var(--ink);
+  --bs-btn-active-color: var(--paper);
+  --bs-btn-active-bg: var(--ink);
+  --bs-btn-active-border-color: var(--ink);
+  --bs-btn-focus-shadow-rgb: 17, 19, 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.btn-raster-solid {
+  --bs-btn-color: var(--paper);
+  --bs-btn-bg: var(--ink);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--red);
+  --bs-btn-hover-border-color: var(--red);
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: var(--red);
+  --bs-btn-active-border-color: var(--red);
+}
+
+.btn-raster-light {
+  --bs-btn-color: #fff;
+  --bs-btn-border-color: #fff;
+  --bs-btn-hover-color: var(--red);
+  --bs-btn-hover-bg: #fff;
+  --bs-btn-hover-border-color: #fff;
+  --bs-btn-active-color: var(--red);
+  --bs-btn-active-bg: #fff;
+  --bs-btn-active-border-color: #fff;
+  --bs-btn-focus-shadow-rgb: 255, 255, 255;
+}
+
+/* 05 Header ---------------------------------------------------------------- */
+
+.site-header {
+  border-bottom: 1px solid var(--ink);
+  background: rgb(232 233 232 / 0.9);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+/* Logo: SUKE DESIGN in Großbuchstaben, DESIGN mit dicker Unterlinie */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  min-height: 3.5rem;
+  font-stretch: 62%;
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.brand-design {
+  font-size: 1rem;
+  padding-bottom: 0.08em;
+  border-bottom: 0.2em solid #000;
+}
+
+/* Bootstrap .nav — a full-width second row on small screens, inline from md */
+.main-nav {
+  --bs-nav-link-padding-x: 0;
+  --bs-nav-link-padding-y: 0.75rem;
+  --bs-nav-link-color: var(--ink);
+  --bs-nav-link-hover-color: var(--red);
+  order: 1;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  width: calc(100% + 2 * var(--site-pad));
+  margin-inline: calc(var(--site-pad) * -1);
+  padding-inline: var(--site-pad);
+  border-top: 1px solid var(--ink-25);
+}
+.main-nav .nav-link {
+  border-bottom: 2px solid transparent;
+}
+.main-nav .nav-link.active {
+  border-bottom-color: var(--red);
+}
+.main-nav .nav-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.grid-toggle {
+  --bs-btn-padding-x: 0.75rem;
+  min-height: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .main-nav {
+    order: 0;
+    gap: 2.25rem;
+    width: auto;
+    margin-inline: 0;
+    padding-inline: 0;
+    border-top: 0;
+  }
+}
+
+/* 06 Hero ------------------------------------------------------------------ */
+
+.hero {
+  padding-top: 2rem;
+  scroll-margin-top: 10rem;
+}
+
+.hero-title {
+  margin: 1.5rem 0 0;
+  font-size: clamp(3.25rem, 16.6vw, 15.5rem);
+}
+.hero-title > span {
+  display: block;
+}
+.hero-title .amp {
+  color: var(--red);
+}
+
+.hero-meta {
+  margin-top: 2rem;
+  padding: 1.25rem 0 3.5rem;
+  border-top: 1px solid var(--ink);
+}
+
+.portrait {
+  width: 7rem;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  filter: grayscale(1);
+  transition: filter 0.5s;
+}
+.portrait:hover {
+  filter: none;
+}
+
+.hero-links a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1rem;
+  border-top: 1px solid var(--ink);
+  transition: color 0.15s;
+}
+.hero-links a:last-child {
+  border-bottom: 1px solid var(--ink);
+}
+.hero-links a:hover {
+  color: var(--red);
+}
+
+@media (min-width: 768px) {
+  .hero {
+    padding-top: 3rem;
+  }
+  .hero-title {
+    margin-top: 2rem;
+  }
+  .hero-meta {
+    margin-top: 3rem;
+    padding-bottom: 5rem;
+  }
+  .portrait {
+    width: 100%;
+    max-width: 180px;
+  }
+}
+
+/* 07 Sections -------------------------------------------------------------- */
+
+.section {
+  padding-block: 3.5rem;
+  border-top: 1px solid var(--ink);
+  scroll-margin-top: calc(var(--header-h) - 1px);
+}
+
+.section-title {
+  margin: 0;
+  font-size: clamp(3rem, 6.5vw, 5.5rem);
+}
+.section-title sup {
+  top: 0.3em;
+  margin-left: 0.5rem;
+  vertical-align: top;
+  font-family: var(--bs-font-monospace);
+  font-size: 0.875rem;
+  font-stretch: 100%;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--red);
+}
+
+.section-head {
+  margin-bottom: 2.5rem;
+}
+.section-head p {
+  line-height: 1.625;
+  color: var(--ink-80);
+}
+
+.section-dark {
+  border-top: 0;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding-block: 6rem;
+  }
+  .section-head {
+    margin-bottom: 3.5rem;
+  }
+  .section-title-sticky {
+    position: sticky;
+    top: 6rem;
+  }
+}
+
+/* 08 Lists (services, expectations, legal notice) -------------------------- */
+
+.rule-list > li {
+  padding-block: 1.75rem;
+  border-top: 1px solid var(--ink-25);
+}
+.rule-list > li:first-child {
+  border-top-color: var(--ink);
+}
+.rule-list h2,
+.rule-list h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.rule-list p {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.625;
+  color: var(--ink-80);
+}
+.rule-list p + p {
+  margin-top: 0.75rem;
+}
+.rule-list .t-label {
+  margin-top: 1rem;
+  font-size: 0.75rem;
+  line-height: 1.35;
+  color: var(--ink-65);
+}
+.rule-list a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.rule-list a:hover {
+  color: var(--red);
+}
+
+.expect-list > li {
+  display: flex;
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid rgb(232 233 232 / 0.25);
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+.expect-list > li:first-child {
+  border-top-color: var(--paper);
+}
+.expect-list > li::before {
+  content: "";
+  flex: none;
+  width: 0.625rem;
+  height: 0.625rem;
+  margin-top: 0.38em;
+  background: var(--red-bright);
+}
+
+.expect-note {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgb(232 233 232 / 0.25);
+}
+.expect-note h3 {
+  margin: 0;
+}
+.expect-note p {
+  margin: 0;
+  line-height: 1.625;
+  color: rgb(232 233 232 / 0.8);
+}
+
+@media (min-width: 768px) {
+  .rule-list > li {
+    padding-block: 2.25rem;
+  }
+  .expect-list > li {
+    font-size: 1.7rem;
+  }
+}
+
+/* 09 Work ------------------------------------------------------------------
+   One <li> per project: a button plus its details.
+   Small screens: accordion. From lg: index on the left, the active
+   project's details sticky on the right (same 12 columns as Bootstrap). */
+
+.work-list {
+  border-bottom: 1px solid var(--ink);
+}
+.work-item {
+  border-top: 1px solid var(--ink);
+}
+
+.work-btn {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: 0.75rem;
+  width: 100%;
+  padding: 1rem 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  text-align: left;
+  scroll-margin-top: calc(var(--header-h) + 0.5rem);
+}
+
+.work-num {
+  font-family: var(--bs-font-monospace);
+  font-size: 0.75rem;
+}
+
+.work-title {
+  font-size: clamp(2.1rem, 4.4vw, 4rem);
+  transition: color 0.15s;
+}
+.work-btn:hover .work-title,
+.work-item.is-active .work-title {
+  color: var(--red);
+}
+
+.work-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.work-item.is-active .work-meta .arrow {
+  color: var(--red);
+  transform: rotate(45deg);
+}
+
+.work-detail {
+  display: none;
+  padding: 0.25rem 0 2.25rem;
+}
+.work-item.is-active .work-detail {
+  display: block;
+}
+
+.work-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border: 1px solid var(--ink);
+  background: #d3d5d3;
+  object-fit: cover;
+  object-position: top;
+}
+
+.work-summary {
+  margin: 1.25rem 0 0;
+  font-size: 1.125rem;
+  line-height: 1.375;
+  min-height: calc(3 * 1.375em); /* immer 3 Zeilen hoch, damit nichts springt */
+}
+
+.work-facts {
+  display: grid;
+  grid-template-columns: 5rem minmax(0, 1fr);
+  row-gap: 0.5rem;
+  margin: 1.25rem 0 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--ink-25);
+}
+.work-facts dt {
+  font-weight: 400;
+  color: var(--ink-65);
+}
+.work-facts dd {
+  margin: 0;
+}
+
+.work-link {
+  margin-top: 1.5rem;
+}
+.work-soon {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  margin: 0;
+  padding-inline: 1.25rem;
+  border: 1px dashed rgb(17 19 20 / 0.5);
+  color: rgb(17 19 20 / 0.7);
+}
+
+@media (min-width: 768px) {
+  .work-btn {
+    padding-block: 1.25rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .work-list {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--gutter);
+    border-bottom: 0;
+  }
+  .work-item {
+    display: contents;
+  }
+  .work-btn {
+    grid-column: 1 / span 7;
+    border-top: 1px solid var(--ink);
+  }
+  .work-item:last-child .work-btn {
+    border-bottom: 1px solid var(--ink);
+  }
+  .work-detail {
+    position: sticky;
+    top: 6rem;
+    grid-column: 8 / span 5;
+    /* --work-rows = number of projects, set by js/main.js */
+    grid-row: 1 / span var(--work-rows, 5);
+    align-self: start;
+    padding: 0;
+  }
+}
+
+/* 10 Process --------------------------------------------------------------- */
+
+.process-list {
+  border-top: 1px solid var(--ink);
+}
+
+.process-step {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--ink-25);
+}
+.process-num {
+  font-stretch: 62%;
+  font-size: 3.75rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--red);
+}
+.process-step h3 {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.process-step p {
+  margin: 0.5rem 0 0;
+  font-size: 0.95rem;
+  line-height: 1.625;
+  color: var(--ink-80);
+}
+
+@media (min-width: 768px) {
+  .process-step {
+    display: block;
+    padding: 1.5rem 1.25rem 0.5rem;
+    border-bottom: 0;
+    border-left: 1px solid var(--ink-25);
+  }
+  .process-step:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .process-num {
+    display: block;
+    font-size: 4.5rem;
+  }
+  .process-step h3 {
+    margin-top: 2.5rem;
+  }
+}
+
+/* 11 Contact --------------------------------------------------------------- */
+
+.section-contact {
+  padding-block: 4rem;
+  background: var(--red);
+  color: #fff;
+  scroll-margin-top: calc(var(--header-h) - 1px);
+}
+.section-contact ::selection {
+  background: #fff;
+  color: var(--red);
+}
+
+.contact-question {
+  margin: 1rem 0 0;
+  font-size: 1.875rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.contact-mail {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-top: 1.5rem;
+  font-size: clamp(1.9rem, 9.4vw, 5rem);
+  text-decoration: underline transparent;
+  text-decoration-thickness: 0.06em;
+  text-underline-offset: 0.1em;
+  transition: text-decoration-color 0.2s;
+}
+.contact-mail:hover {
+  text-decoration-color: #fff;
+}
+
+.contact-meta {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.5);
+}
+.contact-meta p {
+  margin: 0;
+}
+.contact-meta .contact-key {
+  margin-bottom: 0.375rem;
+  font-weight: 500;
+}
+
+@media (min-width: 768px) {
+  .section-contact {
+    padding-block: 7rem;
+  }
+  .contact-question {
+    font-size: 3rem;
+  }
+}
+
+/* 12 Footer ---------------------------------------------------------------- */
+
+.site-footer {
+  padding-block: 1.5rem;
+}
+.site-footer a:hover {
+  color: var(--red);
+}
+
+/* 13 Grid overlay — the page's real Bootstrap columns, toggled in the header */
+
+.grid-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1030;
+  pointer-events: none;
+}
+.grid-overlay .row > * > span {
+  display: block;
+  height: 100%;
+  border-inline: 1px solid rgb(196 47 24 / 0.5);
+  background: rgb(196 47 24 / 0.1);
+}
+
+/* 14 Motion ---------------------------------------------------------------- */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .work-item.is-active .work-detail {
+    animation: fade 0.4s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  /* Scroll reveal. The .js class is set by js/main.js, so nothing
+     stays hidden when scripts are unavailable. */
+  .js [data-reveal] {
+    opacity: 0;
+    transform: translateY(22px);
+    transition:
+      opacity 0.8s cubic-bezier(0.2, 0.7, 0.2, 1),
+      transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .js [data-reveal].is-in {
+    opacity: 1;
+    transform: none;
+  }
+  .process-step:nth-child(2) {
+    transition-delay: 70ms;
+  }
+  .process-step:nth-child(3) {
+    transition-delay: 140ms;
+  }
+  .process-step:nth-child(4) {
+    transition-delay: 210ms;
+  }
+  .process-step:nth-child(5) {
+    transition-delay: 280ms;
+  }
+}
+
+/* 15 FAQ — <details>, im Stil der Regel-Listen ------------------------------ */
+
+.faq-list details {
+  border-top: 1px solid var(--ink-25);
+}
+.faq-list details:first-child {
+  border-top-color: var(--ink);
+}
+.faq-list details:last-child {
+  border-bottom: 1px solid var(--ink);
+}
+.faq-list summary {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 1.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  cursor: pointer;
+  list-style: none;
+}
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+.faq-list summary::after {
+  content: "+";
+  flex: none;
+  font-family: var(--bs-font-monospace);
+  font-weight: 400;
+  color: var(--red);
+}
+.faq-list details[open] summary::after {
+  content: "–";
+}
+.faq-list summary:hover {
+  color: var(--red);
+}
+.faq-list p {
+  max-width: 40rem;
+  margin: 0 0 1.5rem;
+  line-height: 1.625;
+  color: var(--ink-80);
+}
+
+/* 16 Rechtstexte (Impressum & Datenschutz) ---------------------------------- */
+
+.legal-hero {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+.legal-hero .t-display {
+  margin: 1.5rem 0 0;
+  font-size: clamp(3.25rem, 13vw, 11rem);
+}
+.legal-hero .amp {
+  color: var(--red);
+}
+
+.legal-body > section {
+  scroll-margin-top: calc(var(--header-h) - 1px);
+}
+
+.legal h3 {
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--ink-25);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+}
+.legal h3:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+.legal p,
+.legal li {
+  max-width: 44rem;
+  line-height: 1.625;
+  color: var(--ink-80);
+}
+.legal p {
+  margin: 0 0 0.9rem;
+}
+.legal ul {
+  padding-left: 1.1rem;
+}
+.legal li::marker {
+  color: var(--red);
+}
+.legal a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.legal a:hover {
+  color: var(--red);
+}
+.legal strong {
+  color: var(--ink);
+}
