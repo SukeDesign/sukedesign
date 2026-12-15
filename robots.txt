@@ -1,4 +1,20 @@
+# SUKE DESIGN – sukedesign.de
+# Alle Suchmaschinen und KI-Systeme dürfen die Seite lesen und zitieren (SEO + GEO).
+
 User-agent: *
+Allow: /
+
+# KI-Suchsysteme und Assistenten – bewusst ausdrücklich erlaubt
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://sukedesign.de/sitemap.xml

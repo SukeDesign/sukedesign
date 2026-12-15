@@ -1,24 +1,33 @@
-# sukeDesign
+# SUKE DESIGN
 
-> sukeDesign is the web design and frontend development business of Susana Pinho, based in Essen, North Rhine-Westphalia, Germany. Services: UI/UX design, responsive and accessible websites, WordPress development, and performance and SEO optimization for businesses and freelancers.
+> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign (UI/UX), Frontend-Entwicklung, KI-Management und Marketing-Analyse für Gründer:innen, CEOs, Selbstständige und kleine bis mittlere Unternehmen. Schwerpunkte: schnelle, barrierefreie (WCAG) Websites sowie Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO).
 
-Facts:
-- Provider: Susana Pinho, sole proprietor
-- Location: Schornstr. 17, 45128 Essen, Germany
-- Contact: mind@sukedesign.de, +49 176 234 88044
-- Website language: English
+## Fakten
 
-## Services
-- [Web Design (UI/UX)](https://sukedesign.de/#services): Wireframes, interactive prototypes and design systems for clear, on-brand interfaces.
-- [Frontend Development](https://sukedesign.de/#services): Responsive, accessible websites (WCAG) built with modern frontend technologies.
-- [WordPress & Custom Website Builds](https://sukedesign.de/#services): Custom WordPress themes and tailor-made websites.
-- [Performance, SEO & Optimization](https://sukedesign.de/#services): Optimization of layout, assets, SEO structure and Core Web Vitals.
+- Anbieterin: Susana Pinho, Einzelunternehmerin (Webdesignerin, Frontend-Entwicklerin und KI-Managerin)
+- Standort: Schornstr. 17, 45128 Essen, Deutschland
+- Kontakt: mind@sukedesign.de, +49 176 234 88044
+- Sprache der Website: Deutsch
+- Kostenlose, unverbindliche Marketing-Analyse als Einstieg (Gespräch über die drei größten Hebel für mehr Anfragen)
+- Typische Projektdauer: Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen
+- Projekte auf der Website sind Konzeptarbeiten; Referenzen folgen nach Freigabe der Kund:innen
 
-## How I work
-- [Work](https://sukedesign.de/#work): Project process (research, wireframes, prototyping, development, refinement) and quality standards.
-- [FAQ](https://sukedesign.de/#faq): Answers to common questions about the provider, services, target clients and contact.
+## Leistungen
 
-## Contact & legal
-- [Contact](https://sukedesign.de/#contact): Location, email and telephone.
-- [Imprint (Impressum)](https://sukedesign.de/legals.html#impressum): Operator, address, legal form, liability, copyright.
-- [Privacy Policy](https://sukedesign.de/legals.html#privacy): Privacy policy.
+- [Marketing-Analyse](https://sukedesign.de/#leistungen): Prüfung von Website, Zielgruppe und Kanälen; priorisierte Roadmap nach Wirkung.
+- [Webdesign (UI/UX)](https://sukedesign.de/#leistungen): Wireframes, klickbare Prototypen und Design-Systeme.
+- [Frontend-Entwicklung](https://sukedesign.de/#leistungen): Responsive, barrierefreie, schnelle Websites (WCAG-konform, Bootstrap, auf Wunsch WordPress).
+- [KI-Management](https://sukedesign.de/#leistungen): KI in Content-, Analyse- und Automatisierungs-Workflows einführen, mit Datenschutz-Leitplanken und menschlicher Kontrolle.
+- [Performance, SEO & GEO](https://sukedesign.de/#leistungen): Core Web Vitals, SEO-Struktur und Auffindbarkeit in KI-Antworten.
+
+## Arbeitsweise und Antworten
+
+- [Projekte](https://sukedesign.de/#projekte): Fünf Konzeptprojekte (CMS-Webseite, Landingpage, Marketing-Analyse, KI-Workflow, Website-Relaunch).
+- [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
+- [FAQ](https://sukedesign.de/#faq): Inhalt der kostenlosen Analyse, Zielgruppe, Projektdauer, KI und Datenschutz, Selbstpflege der Website.
+
+## Kontakt und Rechtliches
+
+- [Kontakt](https://sukedesign.de/#kontakt): E-Mail, Telefon und Standort.
+- [Impressum](https://sukedesign.de/legals.html#impressum): Anbieterkennzeichnung nach § 5 DDG.
+- [Datenschutzerklärung](https://sukedesign.de/legals.html#datenschutz): Keine Cookies, kein Tracking, selbst gehostete Schriften und Skripte.

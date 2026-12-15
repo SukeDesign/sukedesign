@@ -4,27 +4,43 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>SUKE DESIGN – Webdesign, Frontend &amp; KI-Management aus Essen</title>
-    <meta name="keywords" content="sukedesign, webdesign, frontend, ki-management, marketing-analyse, Essen, Susana Pinho">
     <meta name="description" content="SUKE DESIGN – Webdesign, Frontend-Entwicklung und KI-Management mit Marketing-Analyse für Gründer:innen und CEOs. Persönlich aus Essen.">
     <meta name="theme-color" content="#e8e9e8">
-    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Markiert die Seite sofort als „JavaScript aktiv“ (verhindert Aufblitzen der Scroll-Animationen) -->
+    <script>document.documentElement.classList.add('js')</script>
+
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <!-- Bootstrap auf die genutzten Regeln reduziert (14 statt 233 KB), siehe readme.md -->
+    <link rel="stylesheet" href="css/bootstrap.slim.min.css">
     <link rel="stylesheet" href="css/raster.css">
 
     <link rel="canonical" href="https://sukedesign.de/">
-    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="alternate" hreflang="de" href="https://sukedesign.de/">
+    <link rel="alternate" hreflang="x-default" href="https://sukedesign.de/">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Susana Pinho">
 
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SUKE DESIGN">
     <meta property="og:locale" content="de_DE">
     <meta property="og:title" content="SUKE DESIGN – Webdesign, Frontend &amp; KI-Management">
     <meta property="og:description" content="Webdesign, Frontend und KI-Management mit Marketing-Analyse – für Gründer:innen und CEOs. Persönlich aus Essen.">
-    <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
+    <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SUKE DESIGN – Webdesign, Frontend und KI-Management aus Essen">
     <meta property="og:url" content="https://sukedesign.de/">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SUKE DESIGN – Webdesign, Frontend &amp; KI-Management">
+    <meta name="twitter:description" content="Webdesign, Frontend und KI-Management mit Marketing-Analyse – für Gründer:innen und CEOs. Persönlich aus Essen.">
+    <meta name="twitter:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.jpg">
+    <meta name="twitter:image:alt" content="SUKE DESIGN – Webdesign, Frontend und KI-Management aus Essen">
     <meta name="google-site-verification" content="ZOjwX5hrISt6VXDVQqPy5uhJh35n5JVHeM3oIPVTAA0">
 </head>
 <body>
@@ -51,7 +67,7 @@
         </div>
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
 
         <!-- Hero -->
         <section class="hero container-fluid site-container" id="top">
@@ -61,15 +77,17 @@
             </div>
 
             <h1 class="t-display hero-title">
-                <span>Webdesign</span>
-                <span><span class="amp">&amp;</span> Frontend</span>
-                <span><span class="amp">+</span> KI</span>
+                <!-- Sichtbar: die große Typo-Zeile. Screenreader und Suchmaschinen lesen den vollständigen Satz. -->
+                <span class="visually-hidden">Webdesign, Frontend-Entwicklung und KI-Management aus Essen</span>
+                <span aria-hidden="true">Webdesign</span>
+                <span aria-hidden="true"><span class="amp">&amp;</span> Frontend</span>
+                <span aria-hidden="true"><span class="amp">+</span> KI</span>
             </h1>
 
             <div class="hero-meta">
                 <div class="row gx-3 gx-md-4 gy-4">
                     <figure class="col-12 col-md-2 d-flex d-md-block align-items-end gap-3 mb-0">
-                        <img class="portrait" src="images/dyn/suke.webp" width="240" height="240" alt="Porträt von Susana Pinho, Webdesignerin und Frontend-Entwicklerin in Essen">
+                        <img class="portrait" src="images/dyn/suke.webp" width="240" height="240" decoding="async" alt="Porträt von Susana Pinho, Webdesignerin und Frontend-Entwicklerin in Essen">
                         <figcaption class="t-label mt-md-3">Susana — Essen, DE</figcaption>
                     </figure>
                     <p class="col-12 col-md-6 offset-md-1 t-lead mb-0">
@@ -84,11 +102,11 @@
         </section>
 
         <!-- Leistungen -->
-        <section class="section" id="leistungen">
+        <section class="section" id="leistungen" aria-labelledby="h-leistungen">
             <div class="container-fluid site-container">
                 <div class="row gx-3 gx-md-4 gy-5">
                     <div class="col-12 col-md-4">
-                        <h2 class="t-display section-title section-title-sticky" data-reveal>Leistungen</h2>
+                        <h2 class="t-display section-title section-title-sticky" id="h-leistungen" data-reveal>Leistungen</h2>
                     </div>
                     <div class="col-12 col-md-8">
                         <ul class="list-unstyled rule-list mb-0" role="list">
@@ -134,12 +152,12 @@
         </section>
 
         <!-- Projekte -->
-        <section class="section" id="projekte">
+        <section class="section" id="projekte" aria-labelledby="h-projekte">
             <div class="container-fluid site-container">
                 <div class="section-head">
                     <div class="row gx-3 gx-md-4 gy-4 align-items-end">
                         <div class="col-12 col-md-7">
-                            <h2 class="t-display section-title" data-reveal>Ausgewählte Projekte <sup>(05)</sup></h2>
+                            <h2 class="t-display section-title" id="h-projekte" data-reveal>Ausgewählte Projekte <sup>(05)</sup></h2>
                         </div>
                         <div class="col-12 col-md-5">
                             <p class="mb-0" data-reveal>Jedes Projekt folgt einem klaren Prozess: Analyse, Wireframes, Prototyp, Entwicklung und Feinschliff. Die folgenden Beispiele sind Konzeptarbeiten — echte Referenzen finden Sie weiter unten.</p>
@@ -166,7 +184,7 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-1">
-                            <img class="work-cover" src="images/projects/project-1.svg" width="1600" height="1000" alt="Vorschau: CMS Webseite">
+                            <img class="work-cover" src="images/projects/project-1.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vorschau: CMS Webseite">
                             <p class="work-summary">Eine klar strukturierte Firmenwebsite mit eigenen Leistungsseiten, ruhiger Bildsprache und einem Redaktionssystem, das das Team selbst bedienen kann.</p>
                             <dl class="t-label work-facts">
                                 <dt>Art</dt><dd>Firmenwebsite</dd>
@@ -189,7 +207,7 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-2">
-                            <img class="work-cover" src="images/projects/project-2.svg" width="1600" height="1000" alt="Vorschau: Landingpage">
+                            <img class="work-cover" src="images/projects/project-2.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vorschau: Landingpage">
                             <p class="work-summary">Ein fokussierter One-Pager mit einem einzigen Ziel: das Angebot schnell erklären und zu genau einem Call-to-Action führen.</p>
                             <dl class="t-label work-facts">
                                 <dt>Art</dt><dd>Kampagne</dd>
@@ -212,7 +230,7 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-3">
-                            <img class="work-cover" src="images/projects/project-3.svg" width="1600" height="1000" alt="Vorschau: Marketing-Analyse">
+                            <img class="work-cover" src="images/projects/project-3.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vorschau: Marketing-Analyse">
                             <p class="work-summary">Funnel-Audit für einen Online-Dienstleister: Wo gehen Interessenten verloren, und welche Maßnahme bringt am schnellsten Wirkung?</p>
                             <dl class="t-label work-facts">
                                 <dt>Art</dt><dd>Audit</dd>
@@ -235,7 +253,7 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-4">
-                            <img class="work-cover" src="images/projects/project-4.svg" width="1600" height="1000" alt="Vorschau: KI-Workflow">
+                            <img class="work-cover" src="images/projects/project-4.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vorschau: KI-Workflow">
                             <p class="work-summary">Wiederkehrende Aufgaben in Content und Anfragen-Bearbeitung automatisiert — Entscheidungen bleiben beim Menschen, Datenschutz-Leitplanken inklusive.</p>
                             <dl class="t-label work-facts">
                                 <dt>Art</dt><dd>Automatisierung</dd>
@@ -258,7 +276,7 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-5">
-                            <img class="work-cover" src="images/projects/project-5.svg" width="1600" height="1000" alt="Vorschau: Website-Relaunch">
+                            <img class="work-cover" src="images/projects/project-5.svg" width="1600" height="1000" loading="lazy" decoding="async" alt="Vorschau: Website-Relaunch">
                             <p class="work-summary">Eine bestehende Website von Grund auf neu gedacht: neue Struktur, klarere Typografie, barrierefreie Komponenten und schnellere Seiten.</p>
                             <dl class="t-label work-facts">
                                 <dt>Art</dt><dd>Relaunch</dd>
@@ -368,12 +386,12 @@
         </section>
 
         <!-- Ablauf -->
-        <section class="section" id="ablauf">
+        <section class="section" id="ablauf" aria-labelledby="h-ablauf">
             <div class="container-fluid site-container">
                 <div class="section-head">
                     <div class="row gx-3 gx-md-4 gy-4 align-items-end">
                         <div class="col-12 col-md-7">
-                            <h2 class="t-display section-title" data-reveal>Ablauf</h2>
+                            <h2 class="t-display section-title" id="h-ablauf" data-reveal>Ablauf</h2>
                         </div>
                         <div class="col-12 col-md-4 offset-md-1">
                             <p class="mb-0" data-reveal>Fünf Schritte, immer in dieser Reihenfolge. Sie sehen in jeder Phase Ergebnisse und entscheiden mit mir gemeinsam, wie es weitergeht.</p>
@@ -422,11 +440,11 @@
         </section>
 
         <!-- Was Sie erwarten können -->
-        <section class="section section-dark">
+        <section class="section section-dark" aria-labelledby="h-erwartung">
             <div class="container-fluid site-container">
                 <div class="row gx-3 gx-md-4 gy-5">
                     <div class="col-12 col-md-4">
-                        <h2 class="t-display section-title section-title-sticky" data-reveal>Was Sie erwarten können</h2>
+                        <h2 class="t-display section-title section-title-sticky" id="h-erwartung" data-reveal>Was Sie erwarten können</h2>
                     </div>
                     <div class="col-12 col-md-8">
                         <ul class="list-unstyled expect-list mb-0" role="list">
@@ -446,11 +464,11 @@
         </section>
 
         <!-- FAQ -->
-        <section class="section" id="faq">
+        <section class="section" id="faq" aria-labelledby="h-faq">
             <div class="container-fluid site-container">
                 <div class="row gx-3 gx-md-4 gy-5">
                     <div class="col-12 col-md-4">
-                        <h2 class="t-display section-title section-title-sticky" data-reveal>FAQ</h2>
+                        <h2 class="t-display section-title section-title-sticky" id="h-faq" data-reveal>FAQ</h2>
                     </div>
                     <div class="col-12 col-md-8">
                         <div class="faq-list" data-reveal>
@@ -481,10 +499,10 @@
         </section>
 
         <!-- Kontakt -->
-        <section class="section-contact" id="kontakt">
+        <section class="section-contact" id="kontakt" aria-labelledby="h-kontakt">
             <div class="container-fluid site-container">
                 <p class="t-label mb-0">Kontakt</p>
-                <h2 class="contact-question">Bereit, Ihre Marketingstrategie messbar zu verbessern?</h2>
+                <h2 class="contact-question" id="h-kontakt">Bereit, Ihre Marketingstrategie messbar zu verbessern?</h2>
                 <a class="t-display contact-mail" href="mailto:mind@sukedesign.de?subject=Kostenlose%20Marketing-Analyse">Jetzt Analyse anfragen</a>
 
                 <div class="contact-meta t-label">
@@ -499,8 +517,9 @@
                         </div>
                         <div class="col-12 col-md-3 offset-md-3 text-md-end">
                             <button class="btn btn-raster btn-raster-light" type="button" data-copy="mind@sukedesign.de">
-                                <span aria-live="polite">E-Mail-Adresse kopieren</span>
+                                <span>E-Mail-Adresse kopieren</span>
                             </button>
+                            <span class="visually-hidden" role="status" data-copy-status></span>
                         </div>
                     </div>
                 </div>
@@ -521,16 +540,204 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "SUKE DESIGN",
-        "description": "Webdesign, Frontend-Entwicklung und KI-Management mit Marketing-Analyse in Essen.",
-        "founder": { "@type": "Person", "name": "Susana Pinho" },
-        "url": "https://sukedesign.de",
-        "email": "mind@sukedesign.de",
-        "telephone": "+49-176-23488044",
-        "address": { "@type": "PostalAddress", "streetAddress": "Schornstr. 17", "postalCode": "45128", "addressLocality": "Essen", "addressCountry": "DE" },
-        "areaServed": "DE",
-        "serviceType": ["Webdesign", "Frontend-Entwicklung", "KI-Management", "Marketing-Analyse", "SEO und GEO Optimierung"]
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://sukedesign.de/#website",
+                "url": "https://sukedesign.de/",
+                "name": "SUKE DESIGN",
+                "inLanguage": "de-DE",
+                "publisher": {
+                    "@id": "https://sukedesign.de/#business"
+                }
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://sukedesign.de/#webpage",
+                "url": "https://sukedesign.de/",
+                "name": "SUKE DESIGN – Webdesign, Frontend & KI-Management aus Essen",
+                "isPartOf": {
+                    "@id": "https://sukedesign.de/#website"
+                },
+                "about": {
+                    "@id": "https://sukedesign.de/#business"
+                },
+                "primaryImageOfPage": {
+                    "@id": "https://sukedesign.de/#image"
+                },
+                "inLanguage": "de-DE",
+                "dateModified": "2026-12-15"
+            },
+            {
+                "@type": "ImageObject",
+                "@id": "https://sukedesign.de/#image",
+                "url": "https://sukedesign.de/images/dyn/suke-og-1200x630.jpg",
+                "width": 1200,
+                "height": 630
+            },
+            {
+                "@type": "ProfessionalService",
+                "@id": "https://sukedesign.de/#business",
+                "name": "SUKE DESIGN",
+                "alternateName": "Suke Design",
+                "description": "Webdesign, Frontend-Entwicklung und KI-Management mit Marketing-Analyse für Gründer:innen, CEOs und kleine bis mittlere Unternehmen in Essen und Deutschland.",
+                "url": "https://sukedesign.de/",
+                "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://sukedesign.de/images/icon-512.png",
+                    "width": 512,
+                    "height": 512
+                },
+                "image": {
+                    "@id": "https://sukedesign.de/#image"
+                },
+                "email": "mind@sukedesign.de",
+                "telephone": "+49-176-23488044",
+                "founder": {
+                    "@id": "https://sukedesign.de/#person"
+                },
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Schornstr. 17",
+                    "postalCode": "45128",
+                    "addressLocality": "Essen",
+                    "addressRegion": "Nordrhein-Westfalen",
+                    "addressCountry": "DE"
+                },
+                "areaServed": [
+                    {
+                        "@type": "City",
+                        "name": "Essen"
+                    },
+                    {
+                        "@type": "Country",
+                        "name": "Deutschland"
+                    }
+                ],
+                "knowsLanguage": [
+                    "de"
+                ],
+                "knowsAbout": [
+                    "Webdesign",
+                    "UI/UX-Design",
+                    "Frontend-Entwicklung",
+                    "Barrierefreiheit (WCAG)",
+                    "KI-Management",
+                    "Marketing-Analyse",
+                    "Suchmaschinenoptimierung (SEO)",
+                    "Generative Engine Optimization (GEO)",
+                    "Core Web Vitals"
+                ],
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Leistungen",
+                    "itemListElement": [
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Marketing-Analyse",
+                                "description": "Prüfung von Website, Zielgruppe und Kanälen mit priorisierter Roadmap."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Webdesign (UI/UX)",
+                                "description": "Wireframes, klickbare Prototypen und Design-Systeme."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Frontend-Entwicklung",
+                                "description": "Responsive, barrierefreie und schnelle Websites (WCAG-konform)."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "KI-Management",
+                                "description": "Einführung von KI in Content-, Analyse- und Automatisierungs-Workflows mit Datenschutz-Leitplanken."
+                            }
+                        },
+                        {
+                            "@type": "Offer",
+                            "itemOffered": {
+                                "@type": "Service",
+                                "name": "Performance, SEO & GEO",
+                                "description": "Optimierung von Core Web Vitals, SEO-Struktur und Auffindbarkeit in KI-Antworten."
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://sukedesign.de/#person",
+                "name": "Susana Pinho",
+                "jobTitle": "Webdesignerin, Frontend-Entwicklerin und KI-Managerin",
+                "image": "https://sukedesign.de/images/dyn/suke.webp",
+                "url": "https://sukedesign.de/",
+                "worksFor": {
+                    "@id": "https://sukedesign.de/#business"
+                },
+                "homeLocation": {
+                    "@type": "City",
+                    "name": "Essen"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://sukedesign.de/#faq",
+                "inLanguage": "de-DE",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Was beinhaltet die kostenlose Marketing-Analyse?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ich schaue mir Website, Positionierung und wichtigste Kanäle an und zeige Ihnen in einem kurzen Gespräch die drei größten Hebel für mehr Anfragen. Unverbindlich und ohne Verkaufsdruck."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Für wen ist das Angebot gedacht?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Für Gründer:innen, CEOs und Selbstständige, die Website und Marketing professionalisieren wollen: Start-ups, Dienstleister, Berater:innen und kleine bis mittlere Unternehmen."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Wie lange dauert ein Projekt?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Eine Landingpage ist typischerweise in etwa zwei Wochen live, eine komplette Website in vier bis acht Wochen — je nach Umfang und davon, wie schnell Inhalte und Feedback vorliegen."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Wie setzen Sie KI ein, und was passiert mit meinen Daten?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "KI unterstützt Analyse, Content und Abläufe — Entscheidungen und Freigaben bleiben bei Ihnen. Gemeinsam legen wir fest, welche Daten verwendet werden dürfen, und achten auf DSGVO-konforme Setups."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Kann ich meine Website später selbst pflegen?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Ja. Auf Wunsch baue ich ein WordPress-Setup oder eine leicht verständliche Struktur, mit der Sie Inhalte selbst ändern. Alternativ übernehme ich die Pflege."
+                        }
+                    }
+                ]
+            }
+        ]
     }
     </script>
 </body>

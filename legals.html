@@ -6,22 +6,57 @@
     <title>Impressum &amp; Datenschutz | SUKE DESIGN</title>
     <meta name="description" content="Impressum und Datenschutzerklärung von SUKE DESIGN, Susana Pinho, Schornstr. 17, 45128 Essen.">
     <meta name="theme-color" content="#e8e9e8">
-    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="96x96" href="images/favicon-96.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
     <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="preload" href="fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/bootstrap.slim.min.css">
     <link rel="stylesheet" href="css/raster.css">
 
     <link rel="canonical" href="https://sukedesign.de/legals.html">
+    <link rel="alternate" hreflang="de" href="https://sukedesign.de/legals.html">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Susana Pinho">
 
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="SUKE DESIGN">
     <meta property="og:locale" content="de_DE">
     <meta property="og:title" content="Impressum &amp; Datenschutz | SUKE DESIGN">
     <meta property="og:description" content="Impressum und Datenschutzerklärung von SUKE DESIGN, Susana Pinho, Essen.">
-    <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
+    <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.jpg">
+    <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SUKE DESIGN – Webdesign, Frontend und KI-Management aus Essen">
     <meta property="og:url" content="https://sukedesign.de/legals.html">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Impressum &amp; Datenschutz | SUKE DESIGN">
+    <meta name="twitter:description" content="Impressum und Datenschutzerklärung von SUKE DESIGN, Susana Pinho, Essen.">
+    <meta name="twitter:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.jpg">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://sukedesign.de/legals.html#webpage",
+                "url": "https://sukedesign.de/legals.html",
+                "name": "Impressum & Datenschutz | SUKE DESIGN",
+                "isPartOf": { "@id": "https://sukedesign.de/#website" },
+                "inLanguage": "de-DE"
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://sukedesign.de/" },
+                    { "@type": "ListItem", "position": 2, "name": "Impressum & Datenschutz", "item": "https://sukedesign.de/legals.html" }
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <a class="visually-hidden-focusable skip-link" href="#main">Zum Inhalt springen</a>
@@ -39,7 +74,7 @@
         </div>
     </header>
 
-    <main id="main">
+    <main id="main" tabindex="-1">
 
         <!-- Titel -->
         <section class="legal-hero container-fluid site-container">
@@ -53,11 +88,11 @@
         <div class="legal-body">
 
             <!-- Impressum -->
-            <section class="section" id="impressum">
+            <section class="section" id="impressum" aria-labelledby="h-impressum">
                 <div class="container-fluid site-container">
                     <div class="row gx-3 gx-md-4 gy-5">
                         <div class="col-12 col-md-4">
-                            <h2 class="t-display section-title section-title-sticky">Impressum</h2>
+                            <h2 class="t-display section-title section-title-sticky" id="h-impressum">Impressum</h2>
                         </div>
                         <div class="col-12 col-md-8 legal">
                             <h3>Angaben gemäß § 5 DDG</h3>
@@ -98,11 +133,11 @@
             </section>
 
             <!-- Datenschutz -->
-            <section class="section" id="datenschutz">
+            <section class="section" id="datenschutz" aria-labelledby="h-datenschutz">
                 <div class="container-fluid site-container">
                     <div class="row gx-3 gx-md-4 gy-5">
                         <div class="col-12 col-md-4">
-                            <h2 class="t-display section-title section-title-sticky">Daten&shy;schutz</h2>
+                            <h2 class="t-display section-title section-title-sticky" id="h-datenschutz">Daten&shy;schutz</h2>
                         </div>
                         <div class="col-12 col-md-8 legal">
                             <h3>1. Verantwortliche</h3>

@@ -4,7 +4,7 @@
 
    01 Fonts        06 Hero            11 Contact
    02 Tokens       07 Sections        12 Footer
-   03 Base         08 Lists           13 Grid overlay
+   03 Base         08 Lists           13 (frei)
    04 Type         09 Work            14 Motion
    05 Header       10 Process
    ========================================================================== */
@@ -91,6 +91,11 @@ a {
 ::selection {
   background: var(--red);
   color: #fff;
+}
+
+/* <main tabindex="-1"> ist nur Sprungziel des Skip-Links, kein Bedienelement */
+main:focus {
+  outline: 0;
 }
 
 :focus-visible {
@@ -295,11 +300,6 @@ a {
   outline: 2px solid currentColor;
   outline-offset: 3px;
   box-shadow: none;
-}
-
-.grid-toggle {
-  --bs-btn-padding-x: 0.75rem;
-  min-height: 2.5rem;
 }
 
 @media (min-width: 768px) {
@@ -774,21 +774,6 @@ a {
   color: var(--red);
 }
 
-/* 13 Grid overlay — the page's real Bootstrap columns, toggled in the header */
-
-.grid-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 1030;
-  pointer-events: none;
-}
-.grid-overlay .row > * > span {
-  display: block;
-  height: 100%;
-  border-inline: 1px solid rgb(196 47 24 / 0.5);
-  background: rgb(196 47 24 / 0.1);
-}
-
 /* 14 Motion ---------------------------------------------------------------- */
 
 @keyframes fade {
@@ -1045,5 +1030,17 @@ a {
 @media (prefers-reduced-motion: no-preference) {
   .ref-track {
     scroll-behavior: smooth;
+  }
+}
+
+/* 17 Reduzierte Bewegung — alle Übergänge aus, wenn das System es wünscht --- */
+
+@media (prefers-reduced-motion: reduce) {
+  .arrow,
+  .portrait,
+  .work-title,
+  .hero-links a,
+  .contact-mail {
+    transition: none;
   }
 }

@@ -1,5 +1,5 @@
 /* sukeDesign — "Raster". Plain JavaScript, no dependencies.
-   1 Year · 2 Grid overlay · 3 Active nav link · 4 Project list · 5 Scroll reveal · 6 Copy email */
+   1 Year · 2 Active nav link · 3 Project list · 4 Scroll reveal · 5 Copy email */
 (function () {
   'use strict';
 
@@ -14,27 +14,7 @@
   var year = $('#year');
   if (year) year.textContent = new Date().getFullYear();
 
-  /* 2 Grid overlay — shows the page's Bootstrap columns ------------------ */
-  var overlay = $('#gridOverlay');
-  var gridToggle = $('#gridToggle');
-  if (overlay && gridToggle) {
-    var overlayRow = $('.row', overlay);
-    for (var i = 0; i < 12; i++) {
-      var col = doc.createElement('div');
-      // 4 columns on small screens, 12 from md
-      col.className = i < 4 ? 'col-3 col-md-1' : 'col-md-1 d-none d-md-block';
-      col.appendChild(doc.createElement('span'));
-      overlayRow.appendChild(col);
-    }
-    gridToggle.addEventListener('click', function () {
-      var show = overlay.hidden;
-      overlay.hidden = !show;
-      gridToggle.classList.toggle('active', show);
-      gridToggle.setAttribute('aria-pressed', String(show));
-    });
-  }
-
-  /* 3 Active nav link — the section crossing the middle of the viewport -- */
+  /* 2 Active nav link — the section crossing the middle of the viewport -- */
   var navLinks = $$('#mainNav .nav-link[href^="#"]');
   var spied = navLinks.map(function (a) { return $(a.getAttribute('href')); }).filter(Boolean);
   if (spied.length && 'IntersectionObserver' in window) {
@@ -42,7 +22,7 @@
       navLinks.forEach(function (a) {
         var on = a.getAttribute('href') === '#' + id;
         a.classList.toggle('active', on);
-        if (on) a.setAttribute('aria-current', 'true');
+        if (on) a.setAttribute('aria-current', 'location');
         else a.removeAttribute('aria-current');
       });
     };
@@ -56,7 +36,7 @@
     if (hero) spy.observe(hero); // back at the top: no link is active
   }
 
-  /* 4 Project list — one project open at a time -------------------------- */
+  /* 3 Project list — one project open at a time -------------------------- */
   var items = $$('.work-item');
   if (items.length) {
     var wide = window.matchMedia('(min-width: 992px)');
@@ -88,7 +68,7 @@
     });
   }
 
-  /* 5 Scroll reveal for [data-reveal] ------------------------------------ */
+  /* 4 Scroll reveal for [data-reveal] ------------------------------------ */
   var revealEls = $$('[data-reveal]');
   if ('IntersectionObserver' in window) {
     var reveal = new IntersectionObserver(function (entries) {
@@ -104,7 +84,7 @@
     revealEls.forEach(function (el) { el.classList.add('is-in'); });
   }
 
-  /* 6 Copy email address -------------------------------------------------- */
+  /* 5 Copy email address -------------------------------------------------- */
   var copyText = function (text) {
     // Fallback for http:// and file:// pages, or when the Clipboard API is refused
     var legacyCopy = function () {
@@ -128,13 +108,19 @@
 
   $$('[data-copy]').forEach(function (btn) {
     var label = $('span', btn) || btn;
+    var status = $('[data-copy-status]', btn.parentElement); // unsichtbare Statusmeldung f\u00fcr Screenreader
     var initial = label.textContent;
     var timer;
     btn.addEventListener('click', function () {
       copyText(btn.getAttribute('data-copy')).then(function (ok) {
-        label.textContent = ok ? 'Copied \u2713' : 'Could not copy';
+        var msg = ok ? 'Kopiert \u2713' : 'Kopieren nicht m\u00f6glich';
+        label.textContent = msg;
+        if (status) status.textContent = ok ? 'E-Mail-Adresse in die Zwischenablage kopiert' : msg;
         clearTimeout(timer);
-        timer = setTimeout(function () { label.textContent = initial; }, 1800);
+        timer = setTimeout(function () {
+          label.textContent = initial;
+          if (status) status.textContent = '';
+        }, 1800);
       });
     });
   });
