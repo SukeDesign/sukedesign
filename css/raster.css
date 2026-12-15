@@ -245,7 +245,7 @@ a {
   backdrop-filter: blur(8px);
 }
 
-/* Logo: SUKE DESIGN in Großbuchstaben, DESIGN mit dicker Unterlinie */
+/* Logo: rotes Quadrat + SUKE DESIGN in Großbuchstaben, einheitliche Größe */
 .brand {
   display: inline-flex;
   align-items: center;
@@ -257,11 +257,18 @@ a {
   line-height: 1;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  white-space: nowrap;
+}
+.brand::before {
+  content: "";
+  flex: none;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.6rem;
+  background: var(--red);
 }
 .brand-design {
-  font-size: 1rem;
-  padding-bottom: 0.08em;
-  border-bottom: 0.2em solid #000;
+  margin-left: 0.25em;
 }
 
 /* Bootstrap .nav — a full-width second row on small screens, inline from md */
