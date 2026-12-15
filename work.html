@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projekte &amp; Referenzen | SUKE DESIGN</title>
+    <meta name="description" content="Projekte und Referenzen von SUKE DESIGN: Websites, Themes und Prototypen von Susana Pinho aus Essen.">
+    <meta name="theme-color" content="#e8e9e8">
+    <!-- ENTWURF: noindex entfernen, sobald work.html veröffentlicht werden soll -->
+    <meta name="robots" content="noindex, follow">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/raster.css">
+
+    <link rel="canonical" href="https://sukedesign.de/work.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:title" content="Projekte &amp; Referenzen | SUKE DESIGN">
+    <meta property="og:description" content="Websites, Themes und Prototypen von Susana Pinho aus Essen.">
+    <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://sukedesign.de/work.html">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+    <a class="visually-hidden-focusable skip-link" href="#main">Zum Inhalt springen</a>
+
+    <!-- Pfeil-Icon, wiederverwendet mit <use href="#i-arrow"> -->
+    <svg class="position-absolute" width="0" height="0" aria-hidden="true" focusable="false">
+        <symbol id="i-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M3.5 12.5l9-9M5.5 3.5h7v7"/>
+        </symbol>
+    </svg>
+
+    <header class="site-header sticky-top">
+        <div class="container-fluid site-container d-flex flex-wrap align-items-center justify-content-between column-gap-4">
+            <a class="brand" href="index.html" aria-label="SUKE DESIGN – zur Startseite">Suke <span class="brand-design">Design</span></a>
+            <nav class="nav main-nav t-label" aria-label="Hauptnavigation">
+                <a class="nav-link" href="index.html#leistungen">Leistungen</a>
+                <a class="nav-link active" href="work.html" aria-current="page">Projekte</a>
+                <a class="nav-link" href="index.html#ablauf">Ablauf</a>
+                <a class="nav-link" href="index.html#faq">FAQ</a>
+                <a class="nav-link" href="index.html#kontakt">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- Titel -->
+        <section class="legal-hero container-fluid site-container" id="top">
+            <div class="d-flex flex-wrap justify-content-between column-gap-4 row-gap-1 t-label">
+                <p class="mb-0">Projekte &amp; Referenzen</p>
+                <p class="mb-0">Susana Pinho — Essen</p>
+            </div>
+            <h1 class="t-display">Projekte <sup>(05)</sup></h1>
+        </section>
+
+        <section class="section" id="projekte">
+            <div class="container-fluid site-container">
+                <div class="section-head">
+                    <div class="row gx-3 gx-md-4 gy-4 align-items-end">
+                        <div class="col-12 col-md-5 offset-md-7">
+                            <p class="mb-0">Websites, Themes und Prototypen aus meiner Arbeit. Einige sind Konzept- und Lernprojekte, andere echte Websites. Bei jedem finden Sie die Live-Ansicht und den Code auf GitHub.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!--
+                    PROJEKTE — ein <li class="work-item"> pro Projekt (gleiches Muster wie auf index.html).
+                    Cover-Bilder liegen in images/work/ (aktuell Platzhalter, 1600 × 1000 px).
+                    Bei geänderter Anzahl die "(05)" im Titel anpassen.
+
+                    NICHT ÖFFENTLICH (privates GitHub-Repository, bewusst nicht gelistet):
+                    "data-privacy-app" — Desktop-App (Python + Qt), die sensible Daten lokal mit Ollama
+                    erkennt und durch Platzhalter ersetzt. Erst aufnehmen, wenn das Repository öffentlich
+                    ist, und dann ohne GitHub-Link oder mit korrektem Link.
+                -->
+                <ol class="list-unstyled work-list mb-0" role="list">
+
+                    <li class="work-item is-active" id="alma-iberica-shop">
+                        <button class="work-btn" type="button" aria-expanded="true" aria-controls="project-1">
+                            <span class="work-num">01</span>
+                            <span class="t-display work-title">Alma Ibérica Shop</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Online-Shop — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-1">
+                            <img class="work-cover" src="images/work/alma-iberica-shop.svg" width="1600" height="1000" alt="Vorschau: Alma Ibérica Shop" loading="lazy">
+                            <p class="work-summary">Statischer Shop-Prototyp für portugiesische und spanische Feinkost: Filter, Produktseiten, Warenkorb und Gast-Checkout, entstanden im Rahmen der DSP Academy (KI-Manager). Alle Firmen- und Produktdaten sind erfundene Demo-Daten, die Bestellung ist nur simuliert.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Online-Shop (Prototyp)</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>Shop-Theme / UI/UX / Barrierefreiheit / SEO</dd>
+                                <dt>Technik</dt><dd>HTML / Bootstrap 5 / Vanilla JavaScript / Python (Seitengenerator)</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/alma-iberica-shop/" target="_blank" rel="noopener">Demo ansehen</a>
+                                <a class="link-underline-hover t-label" href="https://github.com/SukeDesign/alma-iberica-shop" target="_blank" rel="noopener">Code auf GitHub</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item" id="centro-portugues-essen">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-2">
+                            <span class="work-num">02</span>
+                            <span class="t-display work-title">Centro Português Essen</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Vereins-Website — 2025</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-2">
+                            <img class="work-cover" src="images/work/centro-portugues-essen.svg" width="1600" height="1000" alt="Vorschau: Centro Português Essen" loading="lazy">
+                            <p class="work-summary">Website für das Portugiesische Zentrum in Essen.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Vereins-Website</dd>
+                                <dt>Jahr</dt><dd>2025</dd>
+                                <dt>Umfang</dt><dd>Webdesign / Frontend / Responsive</dd>
+                                <dt>Technik</dt><dd>HTML / CSS / JavaScript</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://centro-portugues-essen.de/" target="_blank" rel="noopener">Website ansehen</a>
+                                <a class="link-underline-hover t-label" href="https://github.com/SukeDesign/centro-portugues-essen" target="_blank" rel="noopener">Code auf GitHub</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item" id="victorino">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-3">
+                            <span class="work-num">03</span>
+                            <span class="t-display work-title">Victorino</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Hotel-Theme — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-3">
+                            <img class="work-cover" src="images/work/victorino.svg" width="1600" height="1000" alt="Vorschau: Victorino" loading="lazy">
+                            <p class="work-summary">Statisches Website-Theme für Hotels. Ein Gulp-Task erzeugt die Seiten aus wiederverwendbaren Templates und Partials, sodass sich Änderungen an Kopf-, Fußbereich oder Komponenten an einer Stelle für alle Seiten erledigen lassen.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Statisches Theme</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>Theme / Frontend / Build-Prozess</dd>
+                                <dt>Technik</dt><dd>HTML / SCSS / JavaScript / Gulp</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/victorino/" target="_blank" rel="noopener">Demo ansehen</a>
+                                <a class="link-underline-hover t-label" href="https://github.com/SukeDesign/victorino" target="_blank" rel="noopener">Code auf GitHub</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item" id="susana-pinho">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-4">
+                            <span class="work-num">04</span>
+                            <span class="t-display work-title">Susana Pinho — Lebenslauf</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Online-CV — 2026</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-4">
+                            <img class="work-cover" src="images/work/susana-pinho.svg" width="1600" height="1000" alt="Vorschau: Susana Pinho — Lebenslauf" loading="lazy">
+                            <p class="work-summary">Digitaler Lebenslauf als schlanke Website: Webdesign und Frontend-Entwicklung, klar und schnell lesbar.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Persönliche Website</dd>
+                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Umfang</dt><dd>Webdesign / Frontend</dd>
+                                <dt>Technik</dt><dd>HTML / CSS</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/susana-pinho/" target="_blank" rel="noopener">Lebenslauf ansehen</a>
+                                <a class="link-underline-hover t-label" href="https://github.com/SukeDesign/susana-pinho" target="_blank" rel="noopener">Code auf GitHub</a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item" id="johanna-unterberg">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-5">
+                            <span class="work-num">05</span>
+                            <span class="t-display work-title">Johanna Unterberg</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Portfolio-Website</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-5">
+                            <img class="work-cover" src="images/work/johanna-unterberg.svg" width="1600" height="1000" alt="Vorschau: Website von Johanna Unterberg" loading="lazy">
+                            <p class="work-summary">Portfolio-Website der Diplom-Designerin Johanna Unterberg, die in Essen Grafikdesign, Typografie und Buchgestaltung für Soziales, Bildung, Kunst und Kultur macht. Die Seite stellt ihre Arbeiten groß und ruhig in den Mittelpunkt.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Art</dt><dd>Portfolio-Website</dd>
+                                <dt>Umfang</dt><dd>Webdesign / Frontend / Responsive</dd>
+                                <dt>Technik</dt><dd>HTML / CSS / JavaScript / Bootstrap</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://johannaunterberg.de" target="_blank" rel="noopener">Website ansehen</a>
+                            </div>
+                        </div>
+                    </li>
+
+                </ol>
+            </div>
+        </section>
+
+        <!-- Kontakt -->
+        <section class="section-contact" id="kontakt">
+            <div class="container-fluid site-container">
+                <p class="t-label mb-0">Kontakt</p>
+                <h2 class="contact-question">Ein Projekt im Kopf?</h2>
+                <a class="t-display contact-mail" href="mailto:mind@sukedesign.de?subject=Projektanfrage">Jetzt anfragen</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-fluid site-container d-flex flex-wrap align-items-center justify-content-between gap-3 t-label">
+            <p class="mb-0">&copy; <span id="year">2026</span> Suke Design</p>
+            <a class="link-underline-hover" href="legals.html">Impressum &amp; Datenschutz</a>
+            <a class="d-inline-flex align-items-center gap-2" href="#top">Nach oben <svg class="arrow arrow-up" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+    </footer>
+
+    <script src="js/raster.js" defer></script>
+</body>
+</html>
