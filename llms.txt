@@ -8,23 +8,22 @@
 - Standort: Schornstr. 17, 45128 Essen, Deutschland
 - Kontakt: mind@sukedesign.de, +49 176 234 88044
 - Sprache der Website: Deutsch
-- Kostenlose, unverbindliche Marketing-Analyse als Einstieg (Gespräch über die drei größten Hebel für mehr Anfragen)
 - Typische Projektdauer: Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen
 - Projekte auf der Website sind Konzeptarbeiten; Referenzen folgen nach Freigabe der Kund:innen
 
 ## Leistungen
 
-- [Marketing-Analyse](https://sukedesign.de/#leistungen): Prüfung von Website, Zielgruppe und Kanälen; priorisierte Roadmap nach Wirkung.
-- [Webdesign (UI/UX)](https://sukedesign.de/#leistungen): Wireframes, klickbare Prototypen und Design-Systeme.
-- [Frontend-Entwicklung](https://sukedesign.de/#leistungen): Responsive, barrierefreie, schnelle Websites (WCAG-konform, Bootstrap, auf Wunsch WordPress).
-- [KI-Management](https://sukedesign.de/#leistungen): KI in Content-, Analyse- und Automatisierungs-Workflows einführen, mit Datenschutz-Leitplanken und menschlicher Kontrolle.
-- [Performance, SEO & GEO](https://sukedesign.de/#leistungen): Core Web Vitals, SEO-Struktur und Auffindbarkeit in KI-Antworten.
+- [Marketing-Analyse](https://sukedesign.de/#leistungen): Prüfung von Website, Zielgruppe und Werbekanälen; klarer Maßnahmenplan, die wirksamsten Schritte zuerst.
+- [Webdesign (UI/UX)](https://sukedesign.de/#leistungen): Gut bedienbare Gestaltung mit Skizzen, klickbarem Entwurf und einheitlichem Design.
+- [Frontend-Entwicklung](https://sukedesign.de/#leistungen): Schnelle, barrierefreie Websites für alle Geräte (Standard WCAG), auf Wunsch mit WordPress.
+- [KI-Management](https://sukedesign.de/#leistungen): KI in Texte, Auswertungen und wiederkehrende Abläufe einführen, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
+- [Performance, SEO & GEO](https://sukedesign.de/#leistungen): Schnelle Ladezeiten (Core Web Vitals), Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO).
 
 ## Arbeitsweise und Antworten
 
 - [Projekte](https://sukedesign.de/#projekte): Fünf Konzeptprojekte (CMS-Webseite, Landingpage, Marketing-Analyse, KI-Workflow, Website-Relaunch).
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
-- [FAQ](https://sukedesign.de/#faq): Inhalt der kostenlosen Analyse, Zielgruppe, Projektdauer, KI und Datenschutz, Selbstpflege der Website.
+- [FAQ](https://sukedesign.de/#faq): Was die Marketing-Analyse bringt, Zielgruppe, Projektdauer, KI und Datenschutz, Selbstpflege der Website.
 
 ## Kontakt und Rechtliches
 

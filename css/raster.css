@@ -193,58 +193,64 @@ main:focus {
   transform: rotate(-45deg);
 }
 
-/* Bootstrap .btn, Raster flavour */
+/* Bootstrap .btn, Raster flavour — flächig gefüllt, ohne Umrandung.
+   Standard: schwarz · -solid: rot (Hauptaktion) · -light: hell (auf dunklem/rotem Grund).
+   Beim Darüberfahren kippt die Farbe, der Pfeil rückt ein Stück vor. */
 .btn-raster {
-  --bs-btn-padding-x: 1.25rem;
+  --bs-btn-padding-x: 1.5rem;
   --bs-btn-padding-y: 0;
   --bs-btn-font-family: var(--bs-font-monospace);
   --bs-btn-font-size: 0.75rem;
+  --bs-btn-font-weight: 500;
   --bs-btn-line-height: 1;
+  --bs-btn-border-width: 0;
   --bs-btn-border-radius: 0;
-  --bs-btn-color: var(--ink);
-  --bs-btn-border-color: var(--ink);
-  --bs-btn-hover-color: var(--paper);
-  --bs-btn-hover-bg: var(--ink);
-  --bs-btn-hover-border-color: var(--ink);
-  --bs-btn-active-color: var(--paper);
-  --bs-btn-active-bg: var(--ink);
-  --bs-btn-active-border-color: var(--ink);
-  --bs-btn-focus-shadow-rgb: 17, 19, 20;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  min-height: 3rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.btn-raster-solid {
   --bs-btn-color: var(--paper);
   --bs-btn-bg: var(--ink);
   --bs-btn-hover-color: #fff;
   --bs-btn-hover-bg: var(--red);
-  --bs-btn-hover-border-color: var(--red);
   --bs-btn-active-color: #fff;
   --bs-btn-active-bg: var(--red);
-  --bs-btn-active-border-color: var(--red);
+  --bs-btn-focus-shadow-rgb: 17, 19, 20;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 3.25rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color 0.2s, color 0.2s;
+}
+.btn-raster .arrow {
+  transition: transform 0.25s;
+}
+.btn-raster:hover .arrow-down {
+  transform: rotate(135deg) translate(2px, -2px);
+}
+
+.btn-raster-solid {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--red);
+  --bs-btn-hover-color: var(--paper);
+  --bs-btn-hover-bg: var(--ink);
+  --bs-btn-active-color: var(--paper);
+  --bs-btn-active-bg: var(--ink);
 }
 
 .btn-raster-light {
-  --bs-btn-color: #fff;
-  --bs-btn-border-color: #fff;
+  --bs-btn-color: var(--ink);
+  --bs-btn-bg: var(--paper);
   --bs-btn-hover-color: var(--red);
   --bs-btn-hover-bg: #fff;
-  --bs-btn-hover-border-color: #fff;
   --bs-btn-active-color: var(--red);
   --bs-btn-active-bg: #fff;
-  --bs-btn-active-border-color: #fff;
   --bs-btn-focus-shadow-rgb: 255, 255, 255;
 }
 
 /* 05 Header ---------------------------------------------------------------- */
 
 .site-header {
-  border-bottom: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink-25);
   background: rgb(232 233 232 / 0.9);
   -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
@@ -288,7 +294,6 @@ main:focus {
   width: calc(100% + 2 * var(--site-pad));
   margin-inline: calc(var(--site-pad) * -1);
   padding-inline: var(--site-pad);
-  border-top: 1px solid var(--ink-25);
 }
 .main-nav .nav-link {
   border-bottom: 2px solid transparent;
@@ -309,7 +314,6 @@ main:focus {
     width: auto;
     margin-inline: 0;
     padding-inline: 0;
-    border-top: 0;
   }
 }
 
@@ -334,7 +338,6 @@ main:focus {
 .hero-meta {
   margin-top: 2rem;
   padding: 1.25rem 0 3.5rem;
-  border-top: 1px solid var(--ink);
 }
 
 .portrait {
@@ -347,21 +350,6 @@ main:focus {
 }
 .portrait:hover {
   filter: none;
-}
-
-.hero-links a {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-block: 1rem;
-  border-top: 1px solid var(--ink);
-  transition: color 0.15s;
-}
-.hero-links a:last-child {
-  border-bottom: 1px solid var(--ink);
-}
-.hero-links a:hover {
-  color: var(--red);
 }
 
 @media (min-width: 768px) {
@@ -385,7 +373,6 @@ main:focus {
 
 .section {
   padding-block: 3.5rem;
-  border-top: 1px solid var(--ink);
   scroll-margin-top: calc(var(--header-h) - 1px);
 }
 
@@ -414,7 +401,6 @@ main:focus {
 }
 
 .section-dark {
-  border-top: 0;
   background: var(--ink);
   color: var(--paper);
 }
@@ -436,10 +422,9 @@ main:focus {
 
 .rule-list > li {
   padding-block: 1.75rem;
-  border-top: 1px solid var(--ink-25);
 }
-.rule-list > li:first-child {
-  border-top-color: var(--ink);
+.rule-list > li + li {
+  border-top: 1px solid var(--ink-25);
 }
 .rule-list h2,
 .rule-list h3 {
@@ -476,14 +461,10 @@ main:focus {
   display: flex;
   gap: 1rem;
   padding-block: 1.25rem;
-  border-top: 1px solid rgb(232 233 232 / 0.25);
   font-size: 1.25rem;
   font-weight: 500;
   line-height: 1.25;
   letter-spacing: -0.025em;
-}
-.expect-list > li:first-child {
-  border-top-color: var(--paper);
 }
 .expect-list > li::before {
   content: "";
@@ -497,7 +478,6 @@ main:focus {
 .expect-note {
   margin-top: 3rem;
   padding-top: 1.5rem;
-  border-top: 1px solid rgb(232 233 232 / 0.25);
 }
 .expect-note h3 {
   margin: 0;
@@ -522,11 +502,8 @@ main:focus {
    Small screens: accordion. From lg: index on the left, the active
    project's details sticky on the right (same 12 columns as Bootstrap). */
 
-.work-list {
-  border-bottom: 1px solid var(--ink);
-}
-.work-item {
-  border-top: 1px solid var(--ink);
+.work-item + .work-item {
+  border-top: 1px solid var(--ink-25);
 }
 
 .work-btn {
@@ -580,7 +557,6 @@ main:focus {
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
-  border: 1px solid var(--ink);
   background: #d3d5d3;
   object-fit: cover;
   object-position: top;
@@ -598,8 +574,6 @@ main:focus {
   grid-template-columns: 5rem minmax(0, 1fr);
   row-gap: 0.5rem;
   margin: 1.25rem 0 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--ink-25);
 }
 .work-facts dt {
   font-weight: 400;
@@ -633,17 +607,18 @@ main:focus {
     display: grid;
     grid-template-columns: repeat(12, minmax(0, 1fr));
     column-gap: var(--gutter);
-    border-bottom: 0;
   }
   .work-item {
     display: contents;
   }
+  .work-item + .work-item {
+    border-top: 0;
+  }
   .work-btn {
     grid-column: 1 / span 7;
-    border-top: 1px solid var(--ink);
   }
-  .work-item:last-child .work-btn {
-    border-bottom: 1px solid var(--ink);
+  .work-item + .work-item .work-btn {
+    border-top: 1px solid var(--ink-25);
   }
   .work-detail {
     position: sticky;
@@ -658,15 +633,10 @@ main:focus {
 
 /* 10 Process --------------------------------------------------------------- */
 
-.process-list {
-  border-top: 1px solid var(--ink);
-}
-
 .process-step {
   display: grid;
   grid-template-columns: 3.5rem minmax(0, 1fr);
   padding-block: 1.5rem;
-  border-bottom: 1px solid var(--ink-25);
 }
 .process-num {
   font-stretch: 62%;
@@ -692,12 +662,9 @@ main:focus {
   .process-step {
     display: block;
     padding: 1.5rem 1.25rem 0.5rem;
-    border-bottom: 0;
-    border-left: 1px solid var(--ink-25);
   }
   .process-step:first-child {
     padding-left: 0;
-    border-left: 0;
   }
   .process-num {
     display: block;
@@ -745,8 +712,6 @@ main:focus {
 
 .contact-meta {
   margin-top: 3rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid rgb(255 255 255 / 0.5);
 }
 .contact-meta p {
   margin: 0;
@@ -821,14 +786,8 @@ main:focus {
 
 /* 15 FAQ — <details>, im Stil der Regel-Listen ------------------------------ */
 
-.faq-list details {
+.faq-list details + details {
   border-top: 1px solid var(--ink-25);
-}
-.faq-list details:first-child {
-  border-top-color: var(--ink);
-}
-.faq-list details:last-child {
-  border-bottom: 1px solid var(--ink);
 }
 .faq-list summary {
   display: flex;
@@ -971,7 +930,6 @@ main:focus {
   column-gap: 0.75rem;
   row-gap: 0.5rem;
   padding-block: 1rem 1.25rem;
-  border-bottom: 1px solid rgb(232 233 232 / 0.25);
 }
 .ref-num {
   grid-row: 1;
@@ -1039,7 +997,8 @@ main:focus {
   .arrow,
   .portrait,
   .work-title,
-  .hero-links a,
+  .btn-raster,
+  .btn-raster .arrow,
   .contact-mail {
     transition: none;
   }
