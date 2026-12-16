@@ -177,4 +177,56 @@
     }
   }
 
+  /* 9 Hero-Überschrift — Buchstaben einzeln einfliegen lassen ------------- */
+  // Nur ohne "Bewegung reduzieren". Die Animation selbst steckt komplett im CSS.
+  var heroTitle = $('.hero-title');
+  if (heroTitle && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+    var letters = 0;
+
+    // Einen Text in Wörter (.hw) und Buchstaben (.ch) zerlegen, Leerzeichen bleiben
+    var splitText = function (node) {
+      var frag = doc.createDocumentFragment();
+      node.nodeValue.split(/(\s+)/).forEach(function (part) {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(doc.createTextNode(part)); return; }
+        var word = doc.createElement('span');
+        word.className = 'hw';
+        part.split('').forEach(function (char) {
+          var ch = doc.createElement('span');
+          ch.className = 'ch';
+          ch.textContent = char;
+          ch.style.setProperty('--i', letters);
+          ch.style.setProperty('--r', letters % 2 ? '7deg' : '-7deg');
+          letters++;
+          word.appendChild(ch);
+        });
+        frag.appendChild(word);
+      });
+      node.parentNode.replaceChild(frag, node);
+    };
+
+    $$('[aria-hidden="true"]', heroTitle).forEach(function (line) {
+      var walker = doc.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(splitText);
+    });
+    heroTitle.classList.add('is-split');
+
+    // Start erst, wenn die Schrift da ist (sonst springen die Buchstaben beim Schriftwechsel)
+    var fontReady = doc.fonts && doc.fonts.load
+      ? Promise.race([doc.fonts.load('800 1em Archivo'), new Promise(function (resolve) { setTimeout(resolve, 1000); })])
+      : Promise.resolve();
+    fontReady.then(function () {
+      window.requestAnimationFrame(function () { heroTitle.classList.add('is-ready'); });
+    });
+
+    // Wenn alle Buchstaben fertig sind: Animation und will-change entfernen
+    var running = letters;
+    heroTitle.addEventListener('animationend', function (e) {
+      if (!e.target.classList.contains('ch')) return;
+      if (--running === 0) heroTitle.classList.add('is-done');
+    });
+  }
+
 })();

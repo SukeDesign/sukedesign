@@ -335,6 +335,125 @@ main:focus {
   color: var(--red);
 }
 
+/* Buchstaben-Einflug. js/raster.js zerlegt die Zeilen in einzelne Buchstaben
+   (.ch, Wörter in .hw). Es werden nur transform und opacity animiert, also
+   nur Arbeit für die Grafikkarte, kein Layout. Ohne JS oder bei "Bewegung
+   reduzieren" bleibt die Überschrift ganz normal stehen. */
+.hero-title .hw {
+  display: inline-block;
+  white-space: nowrap;
+}
+.hero-title .ch {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* Seitlich einfliegende Buchstaben sollen keinen Querscroll auslösen */
+  .hero {
+    overflow-x: clip;
+  }
+
+  /* Bis das Skript die Buchstaben vorbereitet hat, ist die Zeile unsichtbar
+     (sonst blitzt sie kurz ganz auf). Fallback: nach 2 s erscheint sie
+     in jedem Fall, auch wenn das Skript nicht läuft. */
+  @media (scripting: enabled) {
+    .hero-title:not(.is-split) > span[aria-hidden] {
+      opacity: 0;
+      animation: ch-show 0s 2s forwards;
+    }
+  }
+  @keyframes ch-show {
+    to {
+      opacity: 1;
+    }
+  }
+
+  /* Wartestellung: Buchstaben unsichtbar, bis die Schrift geladen ist */
+  .hero-title:not(.is-ready) .ch {
+    opacity: 0;
+  }
+
+  .hero-title.is-ready .ch {
+    animation-duration: 0.9s;
+    animation-delay: calc(var(--i) * 30ms + 80ms); /* --i = Nummer des Buchstabens */
+    animation-fill-mode: backwards;
+    will-change: transform, opacity;
+  }
+  .hero-title.is-ready [data-fx="fall"] .ch {
+    animation-name: ch-fall;
+  }
+  .hero-title.is-ready [data-fx="side"] .ch {
+    animation-name: ch-side;
+    animation-duration: 0.8s;
+    animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .hero-title.is-ready [data-fx="back"] .ch {
+    animation-name: ch-back;
+    animation-duration: 0.85s;
+    animation-timing-function: cubic-bezier(0.2, 0.9, 0.25, 1.25);
+  }
+  /* Danach Animation und will-change wieder abgeben (spart Grafikspeicher) */
+  .hero-title.is-done [data-fx] .ch {
+    animation: none;
+    will-change: auto;
+  }
+
+  /* Fällt von oben, prallt kurz nach (--r = kleine Drehung, wechselt je Buchstabe) */
+  @keyframes ch-fall {
+    0% {
+      opacity: 0;
+      transform: translateY(-0.8em) rotate(var(--r));
+      animation-timing-function: cubic-bezier(0.5, 0, 0.9, 0.55);
+    }
+    25% {
+      opacity: 1;
+    }
+    60% {
+      opacity: 1;
+      transform: translateY(0) rotate(0);
+      animation-timing-function: cubic-bezier(0.2, 0.6, 0.4, 1);
+    }
+    78% {
+      transform: translateY(-0.045em);
+      animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.5);
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* Wischt von links herein, leicht schräg gezogen */
+  @keyframes ch-side {
+    0% {
+      opacity: 0;
+      transform: translateX(-0.9em) skewX(-14deg);
+    }
+    40% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+
+  /* Taucht aus der Tiefe auf: klein und unsichtbar, wächst auf Normalgröße */
+  @keyframes ch-back {
+    0% {
+      opacity: 0;
+      transform: scale(0.3);
+    }
+    45% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
 .hero-meta {
   margin-top: 2rem;
   padding: 1.25rem 0 3.5rem;

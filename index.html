@@ -80,9 +80,10 @@
             <h1 class="t-display hero-title">
                 <!-- Sichtbar: die große Typo-Zeile. Screenreader und Suchmaschinen lesen den vollständigen Satz. -->
                 <span class="visually-hidden">Webdesign, Frontend-Entwicklung und KI-Management aus Essen</span>
-                <span aria-hidden="true">Webdesign</span>
-                <span aria-hidden="true"><span class="amp">&amp;</span> Frontend</span>
-                <span aria-hidden="true"><span class="amp">+</span> KI</span>
+                <!-- data-fx bestimmt die Einflug-Animation der Buchstaben (js/raster.js, css/raster.css): fall = fällt von oben, side = wischt von links, back = taucht von hinten auf -->
+                <span aria-hidden="true" data-fx="fall">Webdesign</span>
+                <span aria-hidden="true" data-fx="side"><span class="amp">&amp;</span> Frontend</span>
+                <span aria-hidden="true" data-fx="back"><span class="amp">+</span> KI</span>
             </h1>
 
             <div class="hero-meta">
