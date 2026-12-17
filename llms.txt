@@ -13,11 +13,12 @@
 
 ## Leistungen
 
-- [Marketing-Analyse](https://sukedesign.de/#leistungen): Prüfung von Website, Zielgruppe und Werbekanälen; klarer Maßnahmenplan, die wirksamsten Schritte zuerst.
-- [Webdesign (UI/UX)](https://sukedesign.de/#leistungen): Gut bedienbare Gestaltung mit Skizzen, klickbarem Entwurf und einheitlichem Design.
-- [Frontend-Entwicklung](https://sukedesign.de/#leistungen): Schnelle, barrierefreie Websites für alle Geräte (Standard WCAG), auf Wunsch mit WordPress.
-- [KI-Management](https://sukedesign.de/#leistungen): KI in Texte, Auswertungen und wiederkehrende Abläufe einführen, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
-- [Performance, SEO & GEO](https://sukedesign.de/#leistungen): Schnelle Ladezeiten (Core Web Vitals), Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO).
+- [Webdesign (UI/UX)](https://sukedesign.de/#webdesign): Gestaltung von Aufbau, Farben, Schriften und Bedienung einer Website mit Skizzen, klickbarem Entwurf und einheitlichem Design.
+- [Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung einer Website in schnellen, barrierefreien Code (Standard WCAG) für alle Geräte, auf Wunsch in einem CMS zur Selbstpflege.
+- [SEO (Google & Bing)](https://sukedesign.de/#seo): Suchmaschinenoptimierung für Google und Bing: Technik-Check, Core Web Vitals, Titel, Beschreibungen, interne Verlinkung und lokale Sichtbarkeit in Essen und NRW.
+- [GEO (KI-Suche)](https://sukedesign.de/#geo): Generative Engine Optimization: Website für KI-Suchsysteme wie ChatGPT und Perplexity aufbereiten, mit klaren Antworten, strukturierten Daten und llms.txt.
+- [KI-gestützte Weblösungen](https://sukedesign.de/#ki): KI-gestützte Weblösungen und KI-Management: Automatisierung von Texten, Auswertungen und Anfragen, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
+- [Marketing-Analyse](https://sukedesign.de/#marketing-analyse): Prüfung von Website, Zielgruppe und Werbekanälen mit einem klaren Maßnahmenplan, die wirksamsten Schritte zuerst.
 
 ## Arbeitsweise und Antworten
 
