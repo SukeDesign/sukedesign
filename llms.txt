@@ -20,6 +20,10 @@
 - [KI-gestützte Weblösungen](https://sukedesign.de/#ki): KI-gestützte Weblösungen und KI-Management: Automatisierung von Texten, Auswertungen und Anfragen, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
 - [Marketing-Analyse](https://sukedesign.de/#marketing-analyse): Prüfung von Website, Zielgruppe und Werbekanälen mit einem klaren Maßnahmenplan, die wirksamsten Schritte zuerst.
 
+## Leistungsseiten
+
+- [Webdesign in NRW](https://sukedesign.de/webdesign-nrw.html): Webdesign für kleine und mittelständische Unternehmen in NRW: Struktur, Gestaltung, Skizzen und klickbarer Prototyp.
+
 ## Arbeitsweise und Antworten
 
 - [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
