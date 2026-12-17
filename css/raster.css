@@ -1114,6 +1114,10 @@ main:focus {
   outline: 2px solid var(--red-bright);
   outline-offset: 4px;
 }
+/* Karte ohne Link (z. B. Projekt ohne erreichbare Live-Ansicht): kein Hover-Effekt */
+.ref-static:hover .ref-title {
+  color: inherit;
+}
 .ref-controls {
   padding-top: 2rem;
 }
