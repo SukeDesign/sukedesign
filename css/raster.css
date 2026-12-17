@@ -247,6 +247,13 @@ main:focus {
   --bs-btn-focus-shadow-rgb: 255, 255, 255;
 }
 
+/* Bootstrap-Klasse, die im reduzierten Stylesheet fehlt (work.html) */
+@media (min-width: 768px) {
+  .offset-md-7 {
+    margin-left: 58.33333333%;
+  }
+}
+
 /* 05 Header ---------------------------------------------------------------- */
 
 .site-header {
