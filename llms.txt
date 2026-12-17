@@ -8,6 +8,8 @@
 - Standort: Schornstr. 17, 45128 Essen, Deutschland
 - Kontakt: mind@sukedesign.de, +49 176 234 88044
 - Sprache der Website: Deutsch
+- Einzugsgebiet: Unternehmen in Nordrhein-Westfalen (meist online), Termine vor Ort in Essen auf Anfrage
+- Zielgruppe: kleine und mittelständische Unternehmen, Selbstständige, Vereine und Gründer:innen
 - Typische Projektdauer: Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen
 - Projekte: echte, öffentlich einsehbare Arbeiten (Websites, Themes, Prototypen) mit Live-Ansicht; Details unter https://sukedesign.de/work.html
 
@@ -32,6 +34,15 @@
 - [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
 - [FAQ](https://sukedesign.de/#faq): Zielgruppe, Kosten, Projektdauer, Zusammenarbeit außerhalb von Essen, Selbstpflege der Website, SEO und GEO, Barrierefreiheit, KI und Datenschutz, Marketing-Analyse.
+
+## Kurzantworten
+
+- Was ist GEO? Generative Engine Optimization: Eine Website so aufbereiten, dass KI-Assistenten wie ChatGPT oder Perplexity sie verstehen und als Quelle nennen können. GEO ergänzt SEO.
+- Was ist der Unterschied zwischen SEO und GEO? SEO zielt auf Trefferlisten bei Google und Bing, GEO auf Antworten von KI-Systemen.
+- Wie lange dauert ein Projekt? Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen.
+- Arbeitet SUKE DESIGN auch außerhalb von Essen? Ja, meist online mit Unternehmen in ganz Nordrhein-Westfalen; Termine vor Ort sind auf Anfrage möglich.
+- Gibt es eine Ranking-Garantie? Nein. SEO und GEO wirken meist erst nach Wochen bis Monaten; zugesichert werden eine saubere Grundlage, nachvollziehbare Maßnahmen und Messwerte.
+- Kann die Website später selbst gepflegt werden? Ja, je nach Bedarf mit CMS (z. B. WordPress oder Winter CMS), Mini-CMS oder einfacher Struktur.
 
 ## Kontakt und Rechtliches
 
