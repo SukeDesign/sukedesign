@@ -24,6 +24,7 @@
 
 - [Webdesign in NRW](https://sukedesign.de/webdesign-nrw.html): Webdesign für kleine und mittelständische Unternehmen in NRW: Struktur, Gestaltung, Skizzen und klickbarer Prototyp.
 - [Frontend-Entwicklung](https://sukedesign.de/frontend-entwicklung.html): Umsetzung von Websites in schnellen, barrierefreien Code (WCAG) für alle Geräte, auf Wunsch mit CMS zur Selbstpflege.
+- [SEO & GEO (Website-Optimierung)](https://sukedesign.de/seo-geo.html): SEO für Google und Bing sowie GEO für KI-Suchsysteme: Technik-Check, Core Web Vitals, strukturierte Daten, lokale Sichtbarkeit, klare Antworten, llms.txt.
 
 ## Arbeitsweise und Antworten
 
