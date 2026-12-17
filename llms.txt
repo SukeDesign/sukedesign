@@ -23,6 +23,7 @@
 ## Leistungsseiten
 
 - [Webdesign in NRW](https://sukedesign.de/webdesign-nrw.html): Webdesign für kleine und mittelständische Unternehmen in NRW: Struktur, Gestaltung, Skizzen und klickbarer Prototyp.
+- [Frontend-Entwicklung](https://sukedesign.de/frontend-entwicklung.html): Umsetzung von Websites in schnellen, barrierefreien Code (WCAG) für alle Geräte, auf Wunsch mit CMS zur Selbstpflege.
 
 ## Arbeitsweise und Antworten
 
