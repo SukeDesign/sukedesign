@@ -1,6 +1,6 @@
 # SUKE DESIGN
 
-> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign (UI/UX), Frontend-Entwicklung, KI-Management und Marketing-Analyse für Gründer:innen, CEOs, Selbstständige und kleine bis mittlere Unternehmen. Schwerpunkte: schnelle, barrierefreie (WCAG) Websites sowie Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO).
+> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign und Frontend-Entwicklung für kleine und mittelständische Unternehmen in NRW. Schwerpunkte: schnelle, barrierefreie (WCAG) Websites sowie Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO). Zusätzlich: KI-gestützte Weblösungen (KI-Management) und Marketing-Analyse.
 
 ## Fakten
 

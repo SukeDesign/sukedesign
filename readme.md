@@ -1,6 +1,6 @@
 # sukedesign
 
-Webdesign, Frontend & KI-Management – Website von Susana Pinho (https://sukedesign.de)
+Webdesign & Frontend-Entwicklung für Unternehmen in NRW – Website von Susana Pinho (https://sukedesign.de)
 SEO- & GEO-optimiert, statisch, gehostet über GitHub Pages.
 
 ## Wichtige Dateien
