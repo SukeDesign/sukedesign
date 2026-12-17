@@ -13,6 +13,7 @@ SEO- & GEO-optimiert, statisch, gehostet über GitHub Pages.
 | `css/bootstrap.slim.min.css` | Bootstrap, auf die genutzten Regeln reduziert (die Seiten laden diese Datei) |
 | `css/bootstrap.min.css` | Vollständiges Bootstrap, nur Quelle für die Reduzierung |
 | `robots.txt`, `sitemap.xml`, `llms.txt` | Anweisungen für Suchmaschinen und KI-Systeme |
+| `tools/monitoring.md` | Vorlage für die monatliche Kontrolle von Indexierung, Rankings und KI-Sichtbarkeit |
 
 ## Bootstrap neu reduzieren
 
