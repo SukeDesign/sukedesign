@@ -9,7 +9,7 @@
 - Kontakt: mind@sukedesign.de, +49 176 234 88044
 - Sprache der Website: Deutsch
 - Typische Projektdauer: Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen
-- Projekte auf der Website sind Konzeptarbeiten; Referenzen folgen nach Freigabe der Kund:innen
+- Projekte: echte, öffentlich einsehbare Arbeiten (Websites, Themes, Prototypen) mit Live-Ansicht; Details unter https://sukedesign.de/work.html
 
 ## Leistungen
 
@@ -22,7 +22,7 @@
 
 ## Arbeitsweise und Antworten
 
-- [Projekte](https://sukedesign.de/#projekte): Fünf Konzeptprojekte (CMS-Webseite, Landingpage, Marketing-Analyse, KI-Workflow, Website-Relaunch).
+- [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
 - [FAQ](https://sukedesign.de/#faq): Was die Marketing-Analyse bringt, Zielgruppe, Projektdauer, KI und Datenschutz, Selbstpflege der Website.
 
