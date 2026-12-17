@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Projekte &amp; Referenzen | SUKE DESIGN</title>
-    <meta name="description" content="Projekte und Referenzen von SUKE DESIGN: Websites, Themes und Prototypen von Susana Pinho aus Essen.">
+    <title>Projekte &amp; Referenzen: Webdesign aus Essen | SUKE DESIGN</title>
+    <meta name="description" content="Fünf Projekte von Susana Pinho aus Essen: Shop-Prototyp, Hotel-Theme, Vereinsseite, Lebenslauf und Portfolio-Website, mit Rolle, Technik und Ergebnis.">
     <meta name="theme-color" content="#e8e9e8">
-    <!-- ENTWURF: noindex entfernen, sobald work.html veröffentlicht werden soll -->
-    <meta name="robots" content="noindex, follow">
+    <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="preload" href="fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="css/bootstrap.min.css">
@@ -17,8 +16,8 @@
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="de_DE">
-    <meta property="og:title" content="Projekte &amp; Referenzen | SUKE DESIGN">
-    <meta property="og:description" content="Websites, Themes und Prototypen von Susana Pinho aus Essen.">
+    <meta property="og:title" content="Projekte &amp; Referenzen: Webdesign aus Essen | SUKE DESIGN">
+    <meta property="og:description" content="Fünf Projekte mit Rolle, Technik und Ergebnis: Websites, Themes und Prototypen von Susana Pinho aus Essen.">
     <meta property="og:image" content="https://sukedesign.de/images/dyn/suke-og-1200x630.webp">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -64,7 +63,7 @@
                 <div class="section-head">
                     <div class="row gx-3 gx-md-4 gy-4 align-items-end">
                         <div class="col-12 col-md-5 offset-md-7">
-                            <p class="mb-0">Ausgewählte Websites, Themes und Prototypen: von der Landingpage bis zum Shop mit Admin-Dashboard.</p>
+                            <p class="mb-0">Hier siehst du, was ich gebaut habe, mit meiner Rolle, der eingesetzten Technik und dem Ergebnis. Alma Ibérica und Victorino sind Demo-Projekte mit erfundenen Daten; Centro Português, Lebenslauf und Johanna Unterberg sind echte Websites.</p>
                         </div>
                     </div>
                 </div>
@@ -72,7 +71,8 @@
                 <!--
                     PROJEKTE — ein <li class="work-item"> pro Projekt (gleiches Muster wie auf index.html).
                     Cover-Bilder liegen in images/work/ (Screenshots der Live-Seiten, 1280 × 800 px, WebP).
-                    Bei geänderter Anzahl die "(05)" im Titel anpassen.
+                    Bei geänderter Anzahl die "(05)" im Titel anpassen. Pro Projekt: Rolle, Umfang, Technik, Herausforderung und Ergebnis
+                    nur mit belegbaren Angaben füllen; weitere Bilder als zusätzliches <img> in .work-media ergänzen.
 
                     NICHT ÖFFENTLICH (privates GitHub-Repository, bewusst nicht gelistet):
                     "data-privacy-app" — Desktop-App (Python + Qt), die sensible Daten lokal mit Ollama
@@ -86,21 +86,25 @@
                             <span class="work-num">01</span>
                             <span class="t-display work-title">Alma Ibérica Shop</span>
                             <span class="t-label work-meta">
-                                <span class="d-none d-sm-inline">Online-Shop — 2026</span>
+                                <span class="d-none d-sm-inline">Shop-Demo — 2026</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
                         <div class="work-detail" id="project-1">
-                            <img class="work-cover" src="images/work/alma-iberica-shop.webp" width="1280" height="800" alt="Vorschau: Alma Ibérica Shop" loading="lazy">
-                            <p class="work-summary">Shop- und CMS-Prototyp mit einfacher, erweiterbarer Datenbank-Architektur, Admin-Dashboard zur Verwaltung und Statistik-Reports für die Marketing-Analyse.</p>
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/alma-iberica-shop.webp" width="1280" height="800" alt="Startseite von Alma Ibérica, Shop-Prototyp für portugiesische und spanische Feinkost" loading="lazy" decoding="async">
+                            <img class="work-cover" src="images/work/alma-iberica-shop-shop.webp" width="1280" height="800" alt="Alma Ibérica: Shop-Seite mit Filtern nach Kategorie, Marke, Region und Preis" loading="lazy" decoding="async">
+                            </div>
+                            <p class="work-summary">Shop- und CMS-Prototyp für portugiesische und spanische Feinkost: Filter, Suche mit Autocomplete, Warenkorb, Wunschliste, Admin-Dashboard und Statistik-Reports für die Marketing-Analyse. Alle Firmen- und Produktdaten sind erfunden, das Projekt ist eine Demo.</p>
                             <dl class="t-label work-facts">
-                                <dt>Art</dt><dd>Online-Shop mit Mini-CMS (Prototyp)</dd>
-                                <dt>Jahr</dt><dd>2026</dd>
-                                <dt>Umfang</dt><dd>Shop-Theme / Admin-Dashboard / KI-Chat / UI/UX / Barrierefreiheit / SEO</dd>
-                                <dt>Technik</dt><dd>HTML / Bootstrap 5 / Vanilla JavaScript / Datenbank / Stripe / Python (Seitengenerator)</dd>
+                                <dt>Rolle</dt><dd>Konzept, Design und Umsetzung (allein)</dd>
+                                <dt>Umfang</dt><dd>Shop-Theme / Admin-Dashboard / KI-Chat / UI/UX / Barrierefreiheit (WCAG 2.2 AA) / SEO</dd>
+                                <dt>Technik</dt><dd>HTML / Bootstrap 5 / Vanilla JavaScript / Supabase / Stripe / Python (Seitengenerator)</dd>
+                                <dt>Herausforderung</dt><dd>Viele Shop-Seiten einheitlich halten: Ein Python-Generator baut alle Seiten aus gemeinsamen Vorlagen und Produktdaten, damit Änderungen nur einmal nötig sind.</dd>
+                                <dt>Ergebnis</dt><dd>Ein durchklickbarer Shop mit 19 Produkten, Filtern, Warenkorb und Checkout-Ablauf, zugänglich per Tastatur und vorbereitet für Suchmaschinen und KI-Systeme (JSON-LD, llms.txt).</dd>
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/alma-iberica-shop/" target="_blank" rel="noopener">Demo ansehen</a>
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/alma-iberica-shop/" target="_blank" rel="noopener">Demo ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
@@ -110,21 +114,25 @@
                             <span class="work-num">02</span>
                             <span class="t-display work-title">Victorino</span>
                             <span class="t-label work-meta">
-                                <span class="d-none d-sm-inline">Hotel-Theme — 2026</span>
+                                <span class="d-none d-sm-inline">Hotel-Theme-Demo — 2026</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
                         <div class="work-detail" id="project-2">
-                            <img class="work-cover" src="images/work/victorino.webp" width="1280" height="800" alt="Vorschau: Victorino" loading="lazy">
-                            <p class="work-summary">CMS-Theme für Hotels mit IBE, Modulen z. B. für Zimmer, Angebote und Restaurants sowie verschiedenen Darstellungsmöglichkeiten jeder Seite.</p>
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/victorino.webp" width="1280" height="800" alt="Startseite des Hotel-Themes Victorino mit großem Bildbereich" loading="lazy" decoding="async">
+                            <img class="work-cover" src="images/work/victorino-zimmer.webp" width="1280" height="800" alt="Victorino: Seite Zimmer und Suiten mit großem Bildbereich und Navigation" loading="lazy" decoding="async">
+                            </div>
+                            <p class="work-summary">CMS-Theme für Hotels mit IBE, Modulen z. B. für Zimmer, Angebote und Restaurants sowie verschiedenen Darstellungsmöglichkeiten jeder Seite. Die Texte sind Platzhalter, das Projekt ist eine Demo.</p>
                             <dl class="t-label work-facts">
-                                <dt>Art</dt><dd>Statisches Theme</dd>
-                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Rolle</dt><dd>Konzept, Design und Frontend-Entwicklung (allein)</dd>
                                 <dt>Umfang</dt><dd>Theme / Frontend / Build-Prozess</dd>
                                 <dt>Technik</dt><dd>HTML / SCSS / JavaScript / Gulp</dd>
+                                <dt>Herausforderung</dt><dd>Viele Seitentypen mit wiederverwendbaren Modulen abdecken: Ein Gulp-Task setzt Vorlagen und Teile zu statischen Seiten zusammen, damit Kopf, Fuß und Module nur einmal gepflegt werden.</dd>
+                                <dt>Ergebnis</dt><dd>Ein einsetzbares Demo-Theme mit rund 20 Seitenvorlagen, vom Zimmer über Restaurants und Events bis zu Standorten und Team.</dd>
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/victorino/" target="_blank" rel="noopener">Demo ansehen</a>
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/victorino/" target="_blank" rel="noopener">Demo ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
@@ -139,16 +147,19 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-3">
-                            <img class="work-cover" src="images/work/centro-portugues-essen.webp" width="1280" height="800" alt="Vorschau: Centro Português Essen" loading="lazy">
-                            <p class="work-summary">Landingpage für das Portugiesische Zentrum in Essen. Eine Visitenkarte für den Verein.</p>
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/centro-portugues-essen.webp" width="1280" height="800" alt="Landingpage des Centro Português Essen mit Begrüßung und Vereinsangeboten" loading="lazy" decoding="async">
+                            </div>
+                            <p class="work-summary">Landingpage für das Portugiesische Zentrum in Essen, einen kulturellen Verein und Treffpunkt. Sie stellt den Verein, Veranstaltungen wie Kulturabende, Gemeinschaftstreffen und Sprach- und Kochkurse sowie die Kontaktdaten übersichtlich dar.</p>
                             <dl class="t-label work-facts">
-                                <dt>Art</dt><dd>Landingpage</dd>
-                                <dt>Jahr</dt><dd>2025</dd>
-                                <dt>Umfang</dt><dd>Webdesign / Frontend / Responsive</dd>
+                                <dt>Rolle</dt><dd>Design und Umsetzung (allein)</dd>
+                                <dt>Umfang</dt><dd>Webdesign / Frontend / Responsive / Deutsch und Portugiesisch</dd>
                                 <dt>Technik</dt><dd>HTML / CSS / JavaScript</dd>
+                                <dt>Herausforderung</dt><dd>Eine kleine, schnelle Visitenkarte, die zwei Sprachen bedient und ohne großen Pflegeaufwand auskommt.</dd>
+                                <dt>Ergebnis</dt><dd>Eine leichte Seite mit rund 25 KB Code in einer deutschen und einer portugiesischen Fassung.</dd>
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/centro-portugues-essen/" target="_blank" rel="noopener">Website ansehen</a>
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/centro-portugues-essen/" target="_blank" rel="noopener">Website ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
@@ -163,16 +174,19 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-4">
-                            <img class="work-cover" src="images/work/susana-pinho.webp" width="1280" height="800" alt="Vorschau: Susana Pinho — Lebenslauf" loading="lazy">
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/susana-pinho.webp" width="1280" height="800" alt="Online-Lebenslauf von Susana Pinho im dunklen Design" loading="lazy" decoding="async">
+                            </div>
                             <p class="work-summary">Digitaler Lebenslauf als schlanke Website: Webdesign und Frontend-Entwicklung, klar und schnell lesbar.</p>
                             <dl class="t-label work-facts">
-                                <dt>Art</dt><dd>Persönliche Website</dd>
-                                <dt>Jahr</dt><dd>2026</dd>
+                                <dt>Rolle</dt><dd>Design und Umsetzung (allein)</dd>
                                 <dt>Umfang</dt><dd>Webdesign / Frontend</dd>
                                 <dt>Technik</dt><dd>HTML / CSS</dd>
+                                <dt>Herausforderung</dt><dd>Viel Inhalt auf einer Seite lesbar halten: dunkles Design, ruhige Typografie, klare Abschnitte.</dd>
+                                <dt>Ergebnis</dt><dd>Eine Ein-Seiten-Website in einer einzigen HTML-Datei von rund 55 KB.</dd>
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/susana-pinho/" target="_blank" rel="noopener">Lebenslauf ansehen</a>
+                                <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/susana-pinho/" target="_blank" rel="noopener">Lebenslauf ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
@@ -187,15 +201,19 @@
                             </span>
                         </button>
                         <div class="work-detail" id="project-5">
-                            <img class="work-cover" src="images/work/johanna-unterberg.webp" width="1280" height="800" alt="Vorschau: Website von Johanna Unterberg" loading="lazy">
-                            <p class="work-summary">Statische Website der Diplom-Designerin Johanna Unterberg: Grafikdesign, Typografie und Buchgestaltung für Soziales, Bildung, Kunst und Kultur.</p>
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/johanna-unterberg.webp" width="1280" height="800" alt="Website der Designerin Johanna Unterberg mit Arbeitsproben" loading="lazy" decoding="async">
+                            </div>
+                            <p class="work-summary">Statische Website der Diplom-Designerin Johanna Unterberg: Grafikdesign, Typografie und Buchgestaltung für Soziales, Bildung, Kunst und Kultur. Das Design stammt von Johanna Unterberg, die Umsetzung von mir.</p>
                             <dl class="t-label work-facts">
-                                <dt>Art</dt><dd>Portfolio-Website</dd>
-                                <dt>Umfang</dt><dd>Webdesign / Frontend / Responsive</dd>
+                                <dt>Rolle</dt><dd>Frontend-Entwicklung (Design: Johanna Unterberg)</dd>
+                                <dt>Umfang</dt><dd>Frontend / Responsive</dd>
                                 <dt>Technik</dt><dd>HTML / CSS / JavaScript / Bootstrap</dd>
+                                <dt>Herausforderung</dt><dd>Ein vorhandenes Design der Designerin sauber, responsiv und schnell in Code übersetzen, sodass ihre Arbeiten im Mittelpunkt stehen.</dd>
+                                <dt>Ergebnis</dt><dd>Die Website ist online unter johannaunterberg.de.</dd>
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://johannaunterberg.de" target="_blank" rel="noopener">Website ansehen</a>
+                                <a class="btn btn-raster btn-raster-solid" href="https://johannaunterberg.de" target="_blank" rel="noopener">Website ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
