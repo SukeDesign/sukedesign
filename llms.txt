@@ -17,7 +17,7 @@
 ## Leistungen
 
 - [Webdesign & UX/UI](https://sukedesign.de/#webdesign): Konzeption und Gestaltung von Aufbau, Farben, Schriften und Bedienung einer Website, responsiv für alle Geräte, mit Skizzen und klickbarem Entwurf. Für neue Websites und Website-Relaunch.
-- [Themes & Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung des Designs in responsiven, barrierefreien Code (HTML5, CSS3, SCSS, JavaScript und Frameworks, Standard WCAG) als Theme oder fertige Website.
+- [Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung des Designs in responsiven, barrierefreien Code (HTML5, CSS3, SCSS, JavaScript und Frameworks, Standard WCAG) als Theme oder fertige Website.
 - [CMS-Integration](https://sukedesign.de/#cms): Umsetzung von Themes und Modulen in verschiedenen Content-Management-Systemen, zum Beispiel WordPress oder Winter CMS, damit Inhalte selbst gepflegt werden können.
 - [Backend-Integration](https://sukedesign.de/#backend): Anbindung der Website an Inhalte und Daten mit PHP, Laravel und Twig-Templates sowie passenden Datenbankstrukturen, zum Beispiel in October / Winter CMS.
 - [Website-Optimierung](https://sukedesign.de/#optimierung): Performance (Core Web Vitals), Suchmaschinenoptimierung für Google und Bing (SEO), Aufbereitung für KI-Suche wie ChatGPT und Perplexity (GEO) sowie Prüfung der Barrierefreiheit (WCAG).
