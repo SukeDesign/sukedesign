@@ -771,6 +771,16 @@ main:focus {
   .work-item + .work-item .work-btn {
     border-top: 1px solid var(--ink-25);
   }
+  /* Alle Details liegen übereinander im Raster und nehmen immer Platz ein
+     (nur das aktive ist sichtbar). So bleibt die Listenhöhe gleich und die
+     Buttons springen beim Überfahren nicht unter dem Mauszeiger weg. */
+  .work-detail {
+    display: block;
+    visibility: hidden;
+  }
+  .work-item.is-active .work-detail {
+    visibility: visible;
+  }
   .work-detail {
     position: sticky;
     top: 6rem;
