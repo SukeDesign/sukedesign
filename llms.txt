@@ -1,10 +1,10 @@
 # SUKE DESIGN
 
-> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign und Frontend-Entwicklung für kleine und mittelständische Unternehmen in NRW. Schwerpunkte: schnelle, barrierefreie (WCAG) Websites sowie Auffindbarkeit bei Google (SEO) und in KI-Antworten (GEO). Zusätzlich: KI-gestützte Weblösungen (KI-Management) und Marketing-Analyse.
+> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign, Frontend-Entwicklung und CMS-Integration für kleine und mittelständische Unternehmen in NRW. Schwerpunkte: individuelle Gestaltung, responsive Themes (HTML, CSS, JavaScript), Umsetzung in Content-Management-Systemen (z. B. WordPress, Winter CMS) und Backend-Integration (PHP, Twig, Laravel). Dazu: Website-Optimierung (Performance, SEO, GEO, Barrierefreiheit) und KI-gestützte Weblösungen.
 
 ## Fakten
 
-- Anbieterin: Susana Pinho, Einzelunternehmerin (Webdesignerin, Frontend-Entwicklerin und KI-Managerin)
+- Anbieterin: Susana Pinho, Einzelunternehmerin (Webdesignerin und Webentwicklerin: Frontend, CMS-Integration)
 - Standort: Schornstr. 17, 45128 Essen, Deutschland
 - Kontakt: mind@sukedesign.de, +49 176 234 88044
 - Sprache der Website: Deutsch
@@ -16,12 +16,12 @@
 
 ## Leistungen
 
-- [Webdesign (UI/UX)](https://sukedesign.de/#webdesign): Gestaltung von Aufbau, Farben, Schriften und Bedienung einer Website mit Skizzen, klickbarem Entwurf und einheitlichem Design.
-- [Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung einer Website in schnellen, barrierefreien Code (Standard WCAG) für alle Geräte, auf Wunsch in einem CMS zur Selbstpflege.
-- [SEO (Google & Bing)](https://sukedesign.de/#seo): Suchmaschinenoptimierung für Google und Bing: Technik-Check, Core Web Vitals, Titel, Beschreibungen, interne Verlinkung und lokale Sichtbarkeit in Essen und NRW.
-- [GEO (KI-Suche)](https://sukedesign.de/#geo): Generative Engine Optimization: Website für KI-Suchsysteme wie ChatGPT und Perplexity aufbereiten, mit klaren Antworten, strukturierten Daten und llms.txt.
-- [KI-gestützte Weblösungen](https://sukedesign.de/#ki): KI-gestützte Weblösungen und KI-Management: Automatisierung von Texten, Auswertungen und Anfragen, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
-- [Marketing-Analyse](https://sukedesign.de/#marketing-analyse): Prüfung von Website, Zielgruppe und Werbekanälen mit einem klaren Maßnahmenplan, die wirksamsten Schritte zuerst.
+- [Webdesign & UX/UI](https://sukedesign.de/#webdesign): Konzeption und Gestaltung von Aufbau, Farben, Schriften und Bedienung einer Website, responsiv für alle Geräte, mit Skizzen und klickbarem Entwurf. Für neue Websites und Website-Relaunch.
+- [Themes & Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung des Designs in responsiven, barrierefreien Code (HTML5, CSS3, SCSS, JavaScript und Frameworks, Standard WCAG) als Theme oder fertige Website.
+- [CMS-Integration](https://sukedesign.de/#cms): Umsetzung von Themes und Modulen in verschiedenen Content-Management-Systemen, zum Beispiel WordPress oder Winter CMS, damit Inhalte selbst gepflegt werden können.
+- [Backend-Integration](https://sukedesign.de/#backend): Anbindung der Website an Inhalte und Daten mit PHP, Laravel und Twig-Templates sowie passenden Datenbankstrukturen, zum Beispiel in October / Winter CMS.
+- [Website-Optimierung](https://sukedesign.de/#optimierung): Performance (Core Web Vitals), Suchmaschinenoptimierung für Google und Bing (SEO), Aufbereitung für KI-Suche wie ChatGPT und Perplexity (GEO) sowie Prüfung der Barrierefreiheit (WCAG).
+- [KI-gestützte Weblösungen](https://sukedesign.de/#ki): Chatbot, Automatisierungen und Unternehmensgehirn (KI mit dem Wissen des Unternehmens), mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
 
 ## Leistungsseiten
 
@@ -34,7 +34,7 @@
 
 - [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Johanna Unterberg (Portfolio-Website), Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf.
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
-- [FAQ](https://sukedesign.de/#faq): Zielgruppe, Kosten, Projektdauer, Zusammenarbeit außerhalb von Essen, Selbstpflege der Website, SEO und GEO, Barrierefreiheit, KI und Datenschutz, Marketing-Analyse.
+- [FAQ](https://sukedesign.de/#faq): Zielgruppe, Kosten, Projektdauer, Zusammenarbeit außerhalb von Essen, Selbstpflege der Website, SEO und GEO, Barrierefreiheit, KI und Datenschutz, CMS-Themes (z. B. WordPress), Website-Relaunch.
 
 ## Kurzantworten
 
@@ -43,6 +43,7 @@
 - Wie lange dauert ein Projekt? Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen.
 - Arbeitet SUKE DESIGN auch außerhalb von Essen? Ja, meist online mit Unternehmen in ganz Nordrhein-Westfalen; Termine vor Ort sind auf Anfrage möglich.
 - Gibt es eine Ranking-Garantie? Nein. SEO und GEO wirken meist erst nach Wochen bis Monaten; zugesichert werden eine saubere Grundlage, nachvollziehbare Maßnahmen und Messwerte.
+- Entwickelt SUKE DESIGN Themes für WordPress oder andere CMS? Ja, Themes und Module für verschiedene Content-Management-Systeme, zum Beispiel WordPress oder Winter CMS.
 - Kann die Website später selbst gepflegt werden? Ja, je nach Bedarf mit CMS (z. B. WordPress oder Winter CMS), Mini-CMS oder einfacher Struktur.
 
 ## Kontakt und Rechtliches

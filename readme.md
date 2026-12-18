@@ -28,4 +28,4 @@ npx clean-css-cli -O2 -o css/bootstrap.slim.min.css css/bootstrap.slim.min.css
 
 - Neue Seite: in `sitemap.xml` und `llms.txt` eintragen, `lastmod` aktualisieren, in `tools/purgecss.config.cjs` aufnehmen und die Fußzeilen-Links auf allen Seiten ergänzen.
 - FAQ ändern: Fragen/Antworten auch im JSON-LD (`FAQPage`) am Ende der `<head>` anpassen.
-- Leistungen ändern: JSON-LD (`hasOfferCatalog`) und `llms.txt` mitpflegen. Jede Leistung hat auf der Startseite eine eigene `id` (z. B. `#seo`).
+- Leistungen ändern: JSON-LD (`hasOfferCatalog`) und `llms.txt` mitpflegen. Jede Leistung hat auf der Startseite eine eigene `id` (z. B. `#optimierung`).
