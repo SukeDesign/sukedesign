@@ -32,7 +32,7 @@
 
 ## Arbeitsweise und Antworten
 
-- [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
+- [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Johanna Unterberg (Portfolio-Website), Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf.
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
 - [FAQ](https://sukedesign.de/#faq): Zielgruppe, Kosten, Projektdauer, Zusammenarbeit außerhalb von Essen, Selbstpflege der Website, SEO und GEO, Barrierefreiheit, KI und Datenschutz, Marketing-Analyse.
 

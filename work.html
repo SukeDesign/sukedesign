@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projekte &amp; Referenzen: Webdesign aus Essen | SUKE DESIGN</title>
-    <meta name="description" content="Fünf Projekte von Susana Pinho aus Essen: Shop-Prototyp, Hotel-Theme, Vereinsseite, Lebenslauf und Portfolio-Website, mit Rolle, Technik und Ergebnis.">
+    <meta name="description" content="Fünf Projekte von Susana Pinho aus Essen: Portfolio-Website, Shop-Prototyp, Hotel-Theme, Vereinsseite und Lebenslauf, mit Rolle, Technik und Ergebnis.">
     <meta name="theme-color" content="#e8e9e8">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
@@ -89,6 +89,20 @@
                         "position": 1,
                         "item": {
                             "@type": "CreativeWork",
+                            "name": "Johanna Unterberg",
+                            "url": "https://johannaunterberg.de",
+                            "description": "Portfolio-Website der Diplom-Designerin Johanna Unterberg. Design von Johanna Unterberg, Umsetzung von Susana Pinho.",
+                            "creator": {
+                                "@id": "https://sukedesign.de/#person"
+                            },
+                            "inLanguage": "de-DE"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "item": {
+                            "@type": "CreativeWork",
                             "name": "Alma Ibérica Shop",
                             "url": "https://sukedesign.github.io/alma-iberica-shop/",
                             "description": "Shop- und CMS-Prototyp für portugiesische und spanische Feinkost mit Filtern, Suche, Warenkorb, Wunschliste und Admin-Dashboard. Demo mit erfundenen Daten.",
@@ -101,7 +115,7 @@
                     },
                     {
                         "@type": "ListItem",
-                        "position": 2,
+                        "position": 3,
                         "item": {
                             "@type": "CreativeWork",
                             "name": "Victorino",
@@ -116,7 +130,7 @@
                     },
                     {
                         "@type": "ListItem",
-                        "position": 3,
+                        "position": 4,
                         "item": {
                             "@type": "CreativeWork",
                             "name": "Centro Português Essen",
@@ -131,7 +145,7 @@
                     },
                     {
                         "@type": "ListItem",
-                        "position": 4,
+                        "position": 5,
                         "item": {
                             "@type": "CreativeWork",
                             "name": "Susana Pinho — Lebenslauf",
@@ -142,20 +156,6 @@
                             },
                             "inLanguage": "de-DE",
                             "dateCreated": "2026"
-                        }
-                    },
-                    {
-                        "@type": "ListItem",
-                        "position": 5,
-                        "item": {
-                            "@type": "CreativeWork",
-                            "name": "Johanna Unterberg",
-                            "url": "https://johannaunterberg.de",
-                            "description": "Portfolio-Website der Diplom-Designerin Johanna Unterberg. Design von Johanna Unterberg, Umsetzung von Susana Pinho.",
-                            "creator": {
-                                "@id": "https://sukedesign.de/#person"
-                            },
-                            "inLanguage": "de-DE"
                         }
                     }
                 ]
@@ -221,18 +221,45 @@
                 -->
                 <ol class="list-unstyled work-list mb-0" role="list">
 
-                    <li class="work-item is-active" id="alma-iberica-shop">
+                    <li class="work-item is-active" id="johanna-unterberg">
                         <button class="work-btn" type="button" aria-expanded="true" aria-controls="project-1">
                             <span class="work-num">01</span>
+                            <span class="t-display work-title">Johanna Unterberg</span>
+                            <span class="t-label work-meta">
+                                <span class="d-none d-sm-inline">Portfolio-Website</span>
+                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+                            </span>
+                        </button>
+                        <div class="work-detail" id="project-1">
+                            <div class="work-media">
+                            <img class="work-cover" src="images/work/johanna-unterberg.webp" width="1280" height="800" alt="Website der Designerin Johanna Unterberg mit Arbeitsproben" fetchpriority="high" decoding="async">
+                            </div>
+                            <p class="work-summary">Statische Website der Diplom-Designerin Johanna Unterberg: Grafikdesign, Typografie und Buchgestaltung für Soziales, Bildung, Kunst und Kultur. Das Design stammt von Johanna Unterberg, die Umsetzung von mir.</p>
+                            <dl class="t-label work-facts">
+                                <dt>Rolle</dt><dd>Frontend-Entwicklung (Design: Johanna Unterberg)</dd>
+                                <dt>Umfang</dt><dd>Frontend / Responsive</dd>
+                                <dt>Technik</dt><dd>HTML / CSS / JavaScript / Bootstrap</dd>
+                                <dt>Herausforderung</dt><dd>Ein vorhandenes Design der Designerin sauber, responsiv und schnell in Code übersetzen, sodass ihre Arbeiten im Mittelpunkt stehen.</dd>
+                                <dt>Ergebnis</dt><dd>Die Website ist online unter johannaunterberg.de.</dd>
+                            </dl>
+                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
+                                <a class="btn btn-raster btn-raster-solid" href="https://johannaunterberg.de" target="_blank" rel="noopener">Website ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="work-item" id="alma-iberica-shop">
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-2">
+                            <span class="work-num">02</span>
                             <span class="t-display work-title">Alma Ibérica Shop</span>
                             <span class="t-label work-meta">
                                 <span class="d-none d-sm-inline">Shop-Demo — 2026</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
-                        <div class="work-detail" id="project-1">
+                        <div class="work-detail" id="project-2">
                             <div class="work-media">
-                            <img class="work-cover" src="images/work/alma-iberica-shop.webp" width="1280" height="800" alt="Startseite von Alma Ibérica, Shop-Prototyp für portugiesische und spanische Feinkost" fetchpriority="high" decoding="async">
+                            <img class="work-cover" src="images/work/alma-iberica-shop.webp" width="1280" height="800" alt="Startseite von Alma Ibérica, Shop-Prototyp für portugiesische und spanische Feinkost" loading="lazy" decoding="async">
                             <img class="work-cover" src="images/work/alma-iberica-shop-shop.webp" width="1280" height="800" alt="Alma Ibérica: Shop-Seite mit Filtern nach Kategorie, Marke, Region und Preis" loading="lazy" decoding="async">
                             </div>
                             <p class="work-summary">Shop- und CMS-Prototyp für portugiesische und spanische Feinkost: Filter, Suche mit Autocomplete, Warenkorb, Wunschliste, Admin-Dashboard und Statistik-Reports für die Marketing-Analyse. Alle Firmen- und Produktdaten sind erfunden, das Projekt ist eine Demo.</p>
@@ -250,15 +277,15 @@
                     </li>
 
                     <li class="work-item" id="victorino">
-                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-2">
-                            <span class="work-num">02</span>
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-3">
+                            <span class="work-num">03</span>
                             <span class="t-display work-title">Victorino</span>
                             <span class="t-label work-meta">
                                 <span class="d-none d-sm-inline">Hotel-Theme-Demo — 2026</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
-                        <div class="work-detail" id="project-2">
+                        <div class="work-detail" id="project-3">
                             <div class="work-media">
                             <img class="work-cover" src="images/work/victorino.webp" width="1280" height="800" alt="Startseite des Hotel-Themes Victorino mit großem Bildbereich" loading="lazy" decoding="async">
                             <img class="work-cover" src="images/work/victorino-zimmer.webp" width="1280" height="800" alt="Victorino: Seite Zimmer und Suiten mit großem Bildbereich und Navigation" loading="lazy" decoding="async">
@@ -278,15 +305,15 @@
                     </li>
 
                     <li class="work-item" id="centro-portugues-essen">
-                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-3">
-                            <span class="work-num">03</span>
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-4">
+                            <span class="work-num">04</span>
                             <span class="t-display work-title">Centro Português Essen</span>
                             <span class="t-label work-meta">
                                 <span class="d-none d-sm-inline">Landingpage — 2025</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
-                        <div class="work-detail" id="project-3">
+                        <div class="work-detail" id="project-4">
                             <div class="work-media">
                             <img class="work-cover" src="images/work/centro-portugues-essen.webp" width="1280" height="800" alt="Landingpage des Centro Português Essen mit Begrüßung und Vereinsangeboten" loading="lazy" decoding="async">
                             </div>
@@ -305,15 +332,15 @@
                     </li>
 
                     <li class="work-item" id="susana-pinho">
-                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-4">
-                            <span class="work-num">04</span>
+                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-5">
+                            <span class="work-num">05</span>
                             <span class="t-display work-title">Susana Pinho — Lebenslauf</span>
                             <span class="t-label work-meta">
                                 <span class="d-none d-sm-inline">Online-CV — 2026</span>
                                 <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
                             </span>
                         </button>
-                        <div class="work-detail" id="project-4">
+                        <div class="work-detail" id="project-5">
                             <div class="work-media">
                             <img class="work-cover" src="images/work/susana-pinho.webp" width="1280" height="800" alt="Online-Lebenslauf von Susana Pinho im dunklen Design" loading="lazy" decoding="async">
                             </div>
@@ -327,33 +354,6 @@
                             </dl>
                             <div class="work-link d-flex flex-wrap align-items-center gap-3">
                                 <a class="btn btn-raster btn-raster-solid" href="https://sukedesign.github.io/susana-pinho/" target="_blank" rel="noopener">Lebenslauf ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
-                            </div>
-                        </div>
-                    </li>
-
-                    <li class="work-item" id="johanna-unterberg">
-                        <button class="work-btn" type="button" aria-expanded="false" aria-controls="project-5">
-                            <span class="work-num">05</span>
-                            <span class="t-display work-title">Johanna Unterberg</span>
-                            <span class="t-label work-meta">
-                                <span class="d-none d-sm-inline">Portfolio-Website</span>
-                                <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-                            </span>
-                        </button>
-                        <div class="work-detail" id="project-5">
-                            <div class="work-media">
-                            <img class="work-cover" src="images/work/johanna-unterberg.webp" width="1280" height="800" alt="Website der Designerin Johanna Unterberg mit Arbeitsproben" loading="lazy" decoding="async">
-                            </div>
-                            <p class="work-summary">Statische Website der Diplom-Designerin Johanna Unterberg: Grafikdesign, Typografie und Buchgestaltung für Soziales, Bildung, Kunst und Kultur. Das Design stammt von Johanna Unterberg, die Umsetzung von mir.</p>
-                            <dl class="t-label work-facts">
-                                <dt>Rolle</dt><dd>Frontend-Entwicklung (Design: Johanna Unterberg)</dd>
-                                <dt>Umfang</dt><dd>Frontend / Responsive</dd>
-                                <dt>Technik</dt><dd>HTML / CSS / JavaScript / Bootstrap</dd>
-                                <dt>Herausforderung</dt><dd>Ein vorhandenes Design der Designerin sauber, responsiv und schnell in Code übersetzen, sodass ihre Arbeiten im Mittelpunkt stehen.</dd>
-                                <dt>Ergebnis</dt><dd>Die Website ist online unter johannaunterberg.de.</dd>
-                            </dl>
-                            <div class="work-link d-flex flex-wrap align-items-center gap-3">
-                                <a class="btn btn-raster btn-raster-solid" href="https://johannaunterberg.de" target="_blank" rel="noopener">Website ansehen<span class="visually-hidden"> (öffnet in neuem Tab)</span></a>
                             </div>
                         </div>
                     </li>
