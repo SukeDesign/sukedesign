@@ -1,6 +1,6 @@
 # SUKE DESIGN
 
-> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign, Frontend-Entwicklung und CMS-Integration für kleine und mittelständische Unternehmen in NRW. Schwerpunkte: individuelle Gestaltung, responsive Themes (HTML, CSS, JavaScript), Umsetzung in Content-Management-Systemen (z. B. WordPress, Winter CMS) und Backend-Integration (PHP, Twig, Laravel). Dazu: Website-Optimierung (Performance, SEO, GEO, Barrierefreiheit), KI-gestützte Weblösungen und Marketing-Analyse.
+> SUKE DESIGN ist das Ein-Personen-Unternehmen von Susana Pinho in Essen (Nordrhein-Westfalen): Webdesign, Frontend-Entwicklung und CMS-Integration für kleine und mittelständische Unternehmen in NRW. Schwerpunkte: individuelle Gestaltung, responsive Themes (HTML, CSS, JavaScript), Umsetzung in Content-Management-Systemen (z. B. WordPress, Winter CMS) inklusive Anbindung mit PHP, Twig und Laravel. Dazu: Website-Optimierung (Performance, SEO, GEO, Barrierefreiheit), KI-gestützte Weblösungen und Marketing-Analyse.
 
 ## Fakten
 
@@ -18,8 +18,7 @@
 
 - [Webdesign & UX/UI](https://sukedesign.de/#webdesign): Konzeption und Gestaltung von Aufbau, Farben, Schriften und Bedienung einer Website, responsiv für alle Geräte, mit Skizzen und klickbarem Entwurf. Für neue Websites und Website-Relaunch.
 - [Frontend-Entwicklung](https://sukedesign.de/#frontend): Umsetzung des Designs in responsiven, barrierefreien Code (HTML5, CSS3, SCSS, JavaScript und Frameworks, Standard WCAG) als Theme oder fertige Website.
-- [CMS-Integration](https://sukedesign.de/#cms): Umsetzung von Themes und Modulen in verschiedenen Content-Management-Systemen, zum Beispiel WordPress oder Winter CMS, damit Inhalte selbst gepflegt werden können.
-- [Backend-Integration](https://sukedesign.de/#backend): Anbindung der Website an Inhalte und Daten mit PHP, Laravel und Twig-Templates sowie passenden Datenbankstrukturen, zum Beispiel in October / Winter CMS.
+- [CMS-Integration](https://sukedesign.de/#cms): Umsetzung von Themes und Modulen in verschiedenen Content-Management-Systemen, damit Inhalte selbst gepflegt werden können, inklusive Anbindung mit PHP, Laravel und Twig-Templates sowie passenden Datenbankstrukturen, zum Beispiel in WordPress oder Winter CMS.
 - [Website-Optimierung](https://sukedesign.de/#optimierung): Performance (Core Web Vitals), Suchmaschinenoptimierung für Google und Bing (SEO), Aufbereitung für KI-Suche wie ChatGPT und Perplexity (GEO) sowie Prüfung der Barrierefreiheit (WCAG).
 - [KI-gestützte Weblösungen](https://sukedesign.de/#ki): Chatbot, Automatisierungen und Wissensassistent, der Fragen aus Dokumenten, E-Mails und ERP-Exporten beantwortet, mit klaren Datenschutz-Regeln und menschlicher Kontrolle.
 - [Marketing-Analyse](https://sukedesign.de/#marketing-analyse): Prüfung von Website, Zielgruppe und Werbekanälen mit einem klaren Maßnahmenplan, die wirksamsten Schritte zuerst.
