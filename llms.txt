@@ -12,7 +12,7 @@
 - Einzugsgebiet: Unternehmen in Nordrhein-Westfalen (meist online), Termine vor Ort in Essen auf Anfrage
 - Zielgruppe: kleine und mittelständische Unternehmen, Selbstständige, Vereine und Gründer:innen
 - Typische Projektdauer: Landingpage etwa zwei Wochen, komplette Website vier bis acht Wochen
-- Projekte: echte, öffentlich einsehbare Arbeiten (Websites, Themes, Prototypen) (überwiegend mit Live-Ansicht); Details unter https://sukedesign.de/work.html
+- Projekte: echte, öffentlich einsehbare Arbeiten (Websites, Themes, Prototypen) mit Live-Ansicht; Details unter https://sukedesign.de/work.html
 
 ## Leistungen
 
@@ -32,7 +32,7 @@
 
 ## Arbeitsweise und Antworten
 
-- [Projekte](https://sukedesign.de/work.html): Fünf Projekte (vier mit Live-Ansicht): Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
+- [Projekte](https://sukedesign.de/work.html): Fünf Projekte mit Live-Ansicht: Alma Ibérica Shop (Online-Shop-Prototyp), Victorino (Hotel-Theme), Centro Português Essen (Landingpage), Online-Lebenslauf, Johanna Unterberg (Portfolio-Website).
 - [Ablauf](https://sukedesign.de/#ablauf): Analyse, Wireframes, Prototyp, Entwicklung, Optimierung.
 - [FAQ](https://sukedesign.de/#faq): Zielgruppe, Kosten, Projektdauer, Zusammenarbeit außerhalb von Essen, Selbstpflege der Website, SEO und GEO, Barrierefreiheit, KI und Datenschutz, Marketing-Analyse.
 
